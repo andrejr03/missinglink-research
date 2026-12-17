@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "MissingLink: Cue Sensitivity and Target Discrimination in Linear Probes of Arithmetic Determinacy"
+version: "1.1"
+abstract: "An exploratory study of how the training association between an irrelevant prompt edit and the label changes what a linear probe responds to. At 75 % agreement cue sensitivity rose substantially while most target discrimination remained. At 100 % discrimination fell close to chance."
+authors:
+  - family-names: Ramos
+    given-names: André
+    affiliation: "Universidade da Beira Interior, Portugal"
+keywords:
+  - linear probes
+  - interpretability
+  - language models
+  - spurious correlation
+  - arithmetic determinacy
+license: MIT
+repository-code: "https://github.com/andrejr03/missinglink-research"
+preferred-citation:
+  type: unpublished
+  title: "Cue Sensitivity and Target Discrimination in Linear Probes of Arithmetic Determinacy"
+  authors:
+    - family-names: Ramos
+      given-names: André
+      affiliation: "Universidade da Beira Interior, Portugal"
+  year: 2026
+  month: 12
+  notes: "Exploratory research manuscript, version 1.1. Not peer reviewed."
+  url: "https://github.com/andrejr03/missinglink-research"

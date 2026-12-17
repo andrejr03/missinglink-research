@@ -1,0 +1,19 @@
+{
+ "evaluator_a": {
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "identity_basis": "Model identifier recorded in the local session log.",
+  "role": "Informed. The same system designed the study, wrote the protocol and the scoring code, and knew the generator and the equal class balance.",
+  "conversation": "One conversation for all eight batches.",
+  "tools": "File access was present. It reported using no code or solver to obtain an answer.",
+  "prompts_shown": "Original wording for all 256 prompts."
+ },
+ "evaluator_b": {
+  "model": "GPT-6.2 Sol, medium reasoning effort, in the Codex application",
+  "identity_basis": "Reported by the person who ran the session. The environment described itself only as based on GPT-6 and exposed no exact verified model label.",
+  "role": "No known knowledge of the study design. This was not verified.",
+  "conversation": "One conversation for all eight batches.",
+  "tools": "Code execution was available for file handling. It reported using no tool to solve an item or to generate a price list.",
+  "prompts_shown": "32 prompts in original wording, 32 with the repeated introduction shortened and 192 with price statements rewritten as equations, by its own report."
+ },
+ "note": "Both evaluators received the same 256-prompt package. What was displayed to them differed, so the two records are not a controlled comparison of models."
+}

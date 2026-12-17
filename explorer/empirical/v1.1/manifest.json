@@ -1,0 +1,70 @@
+{
+ "artifacts": {
+  "behaviour.json": {
+   "bytes": 8060,
+   "schema": "explorer-behaviour/1",
+   "sha256": "f91b0a7ad46f3f1d7cdeae299a43d05048f7fd6ece63a867475e1ad35340da9f",
+   "status": "POST HOC"
+  },
+  "record.json": {
+   "bytes": 11179,
+   "schema": "explorer-record/2",
+   "sha256": "1c1410549bf51eaa25035f37d70233230f123627ae1d18596b5c60d34a6ededd",
+   "status": "EXPLORATORY"
+  },
+  "study_a.json": {
+   "bytes": 112727,
+   "schema": "explorer-study-a/1",
+   "sha256": "e18ed9ee9bfc38b5b830c05184ff0358a50c5a3bb3a020ce87776ca6a0c9343b",
+   "status": "EXPLORATORY"
+  },
+  "study_b.json": {
+   "bytes": 590759,
+   "schema": "explorer-study-b/2",
+   "sha256": "b119bc0b50c017b600f8e283d8c123b858784dbd73e69424da3756feb6af49f8",
+   "status": "EXPLORATORY"
+  }
+ },
+ "confirmatory": false,
+ "documents": {
+  "manuscript": {
+   "path": "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.md",
+   "sha256": "2cfe04abc8dd098dd36c46a44c62594b1997505b932ca5962785bd2691840cb3"
+  },
+  "manuscript_pdf": {
+   "path": "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.pdf",
+   "sha256": "831f735426af1d8cc586084bd586f34bfe893f643c520f4fd067943ad42087a2"
+  }
+ },
+ "provenance_commit": "ecbc0bf2ce82977d1de8ac0f970626da1d4d3589",
+ "release_id": "MISSINGLINK-EXPLORATORY-v1.1",
+ "schema": "explorer-empirical/2",
+ "sources": {
+  "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.md": "2cfe04abc8dd098dd36c46a44c62594b1997505b932ca5962785bd2691840cb3",
+  "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.pdf": "831f735426af1d8cc586084bd586f34bfe893f643c520f4fd067943ad42087a2",
+  "paper/claims.json": "bf9f2965d3b98b4060339b64da4a9c934185ba21d9594a35f1122d341a9bc211",
+  "paper/status.json": "ac063a12e8230d526e93d3e7beedd9b76e3fefe953c6f93e4aa73989f7771dd5",
+  "results/PROVENANCE.json": "93334c2aa9f674c7727e9b3fe6c21f3dda2d83a3a67c5be889eac14ba9e1843c",
+  "results/study_a/design_facts.json": "b3c5e3d8058af61ec62b138b503dc32ad2e7bbf9f851b83f9f7fec477918bf7f",
+  "results/study_a/extraction.json": "0054d9f71ebcada22c52857e58c727a9eca2989a85c9c850e769e8ba1b389f91",
+  "results/study_a/inputs.json": "fad843f5e1612acef2af5826c597245b9894bd4a817e47662e779afcf38483f2",
+  "results/study_a/model_logit.json": "f3ad2eab58fdec856263272984d71ca8f4e460957e8aa6ae1de4746a0bcc811c",
+  "results/study_a/readouts.json": "1557bb8f0dcd1156a9fb61b53a0d93881b09e5570b21dc49f88e3e0b07266446",
+  "results/study_a/results.json": "0d04cf20244023fbb901530358a9dac68b41fa83d244917c2c97bedbce17d28e",
+  "results/study_a/separation.json": "673c1611ef974c6cbe37539016969e17a0c60597abe3e30dcf9be279390f9508",
+  "results/study_b/design.json": "8e8bf5cea1290332f9ee6a332751eb78ef54f17b410d288b1d11541f90846569",
+  "results/study_b/evaluator_records/evaluator_a.jsonl": "f929abcfaf59b02c6426a523b079a717b4ccf8a19c3cb49be8b7aca9b67ca0ec",
+  "results/study_b/evaluator_records/evaluator_b.jsonl": "7f1019f151558cd8ca710742f4c46a274a1b6ba45380c98615af4d07f39d3167",
+  "results/study_b/evaluators.json": "5868936d307dad75450156fb5674091b17e3cf4cf9a097f7bae0db7eb8374122",
+  "results/study_b/prompts.jsonl": "197554eae8a556204383ac4f12cc623bebe21082749acd30811edc8183111013",
+  "results/study_b/summary.json": "c2cd8dbb3e7e47e1e6889632b47e88447cd3015b0e697cc8bb98221c7eafb065",
+  "results/study_b/verification.json": "f7f83d09971db22e5dedc012d90ae013a4060dc305274f950e158b5a0ff2a0dd"
+ },
+ "statement": "Results of an exploratory study. A stricter confirmatory study was designed but has not been run, and nothing here is a result of it.",
+ "status": "EXPLORATORY",
+ "studies": {
+  "A": "Training alignment and linear probes",
+  "B": "Correct answers and valid evidence",
+  "behaviour": "Yes/No preference of the probed model, post hoc"
+ }
+}

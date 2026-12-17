@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 377" role="img" aria-labelledby="title description">
+<title id="title">Structural generalisation</title>
+<desc id="description">The endpoint diagrams show A anchored and B free. The first switch connects P to A, the second connects R to A. F2 allows two-sided radius two; F2L has distance six.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#00635e"/></marker></defs>
+<rect width="960" height="377" rx="15" fill="#f2f7f6"/>
+<text x="27" y="39" text-anchor="start" font-family="system-ui, sans-serif" font-size="26" fill="#142d3a" font-weight="740">Progressively constrain structural shortcuts</text>
+<rect x="27" y="60" width="283" height="88" rx="8" fill="#ffffff" stroke="#aac3c2"/><text x="41" y="85" text-anchor="start" font-family="system-ui, sans-serif" font-size="17" fill="#00635e" font-weight="700">F1 · Chain cut</text><text x="41" y="106" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">One core slot swaps an edge.</text><text x="41" y="127" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">Predecessor degree remains useful.</text>
+<rect x="339" y="60" width="283" height="88" rx="8" fill="#ffffff" stroke="#aac3c2"/><text x="353" y="85" text-anchor="start" font-family="system-ui, sans-serif" font-size="17" fill="#00635e" font-weight="700">F2 · Endpoint switch</text><text x="353" y="106" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">Distance 3 or 4 when connected.</text><text x="353" y="127" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">Two-sided radius two solves.</text>
+<rect x="651" y="60" width="282" height="88" rx="8" fill="#ffffff" stroke="#aac3c2"/><text x="665" y="85" text-anchor="start" font-family="system-ui, sans-serif" font-size="17" fill="#00635e" font-weight="700">F2L · Longer endpoint switch</text><text x="665" y="106" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">Distance 6 when connected.</text><text x="665" y="127" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#466374" font-weight="500">Radius two + one joining edge ties.</text>
+<text x="27" y="184" text-anchor="start" font-family="system-ui, sans-serif" font-size="18" fill="#142d3a" font-weight="700">F2 / F2L switch · one anchor, two mirrored stubs and two suffixes</text>
+<text x="42" y="219" text-anchor="start" font-family="system-ui, sans-serif" font-size="16" fill="#00635e" font-weight="700">σ = 0</text>
+<text x="127" y="239" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">Anchored A stub</text>
+<text x="127" y="291" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">Free B stub</text>
+<text x="366" y="239" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">P → query 0</text>
+<text x="366" y="291" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">R → query 1</text>
+<path d="M251 235L353 235" fill="none" stroke="#00635e" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M251 287L353 287" fill="none" stroke="#00635e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="502" y="219" text-anchor="start" font-family="system-ui, sans-serif" font-size="16" fill="#00635e" font-weight="700">σ = 1</text>
+<text x="587" y="239" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">Anchored A stub</text>
+<text x="587" y="291" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">Free B stub</text>
+<text x="826" y="239" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">P → query 0</text>
+<text x="826" y="291" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" fill="#142d3a" font-weight="500">R → query 1</text>
+<path d="M711 235L813 287" fill="none" stroke="#00635e" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M711 287L813 235" fill="none" stroke="#00635e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="27" y="331" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" fill="#466374" font-weight="500">At a fixed query and edit: same specified degrees, unigram/bigram bags and anonymous local views.</text>
+<text x="27" y="356" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" fill="#466374" font-weight="500">Two radius-two searches plus one joining edge reach at most five edges. F2L needs six.</text>
+</svg>

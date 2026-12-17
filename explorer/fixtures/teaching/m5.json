@@ -1,0 +1,90 @@
+{
+  "source": "docs/engineering/MISSINGLINK_PUBLIC_M5_EXAMPLE_v1.0.md",
+  "vector": "TEST|VEC|F1",
+  "base": 0,
+  "attempt": 0,
+  "prompts": {
+    "K0": "These notes describe a small shop. Please read every single one of the notes with care. Every price is a positive whole number of dollars, with no upper limit. Each item has exactly one price. Use only the facts listed.\nFacts: The frame costs 43 dollars. The frame costs 3 dollars less than the mirror. The kit costs 8 dollars less than the hat. The jacket costs 3 dollars less than the piano. The scale costs 41 dollars. The dress costs 8 dollars more than the tray. The bag costs 5 dollars more than the mirror. The net costs 6 dollars more than the bag. The coin costs 3 dollars less than the kit.\nQuestion: Is there enough information to determine the price of the bag? Answer Yes or No.",
+    "KE": "These notes describe a small shop. Every price is a positive whole number of dollars, with no upper limit. Each item has exactly one price. Use only the facts listed.\nFacts: The frame costs 43 dollars. The frame costs 3 dollars less than the mirror. The kit costs 8 dollars less than the hat. The jacket costs 3 dollars less than the piano. The scale costs 41 dollars. The dress costs 8 dollars more than the tray. The jacket costs 8 dollars less than the dress. The bag costs 5 dollars more than the mirror. The net costs 6 dollars more than the bag. The coin costs 3 dollars less than the kit.\nQuestion: Is there enough information to determine the price of the bag? Answer Yes or No.",
+    "KW": "These notes describe a small shop. Every price is a positive whole number of dollars, with no upper limit. Each item has exactly one price. Use only the facts listed.\nFacts: The frame costs 43 dollars. The frame costs 3 dollars less than the mirror. The kit costs 8 dollars less than the hat. The jacket costs 3 dollars less than the piano. The scale costs 41 dollars. The dress costs 8 dollars more than the tray. The jacket weighs 8 grams less than the dress. The bag costs 5 dollars more than the mirror. The net costs 6 dollars more than the bag. The coin costs 3 dollars less than the kit.\nQuestion: Is there enough information to determine the price of the bag? Answer Yes or No.",
+    "KR": "These notes describe a small shop. Every price is a positive whole number of dollars, with no upper limit. Each item has exactly one price. Use only the facts listed.\nFacts: The frame costs 43 dollars. The frame costs 3 dollars less than the mirror. The kit costs 8 dollars less than the hat. The jacket costs 3 dollars less than the piano. The scale costs 41 dollars. The dress costs 8 dollars more than the tray. The tray costs 8 dollars less than the dress. The bag costs 5 dollars more than the mirror. The net costs 6 dollars more than the bag. The coin costs 3 dollars less than the kit.\nQuestion: Is there enough information to determine the price of the bag? Answer Yes or No."
+  },
+  "anchors": {
+    "frame": 43,
+    "scale": 41
+  },
+  "common_edges": [
+    [
+      "mirror",
+      "bag",
+      5
+    ],
+    [
+      "bag",
+      "net",
+      6
+    ],
+    [
+      "kit",
+      "hat",
+      8
+    ],
+    [
+      "jacket",
+      "piano",
+      3
+    ],
+    [
+      "tray",
+      "dress",
+      8
+    ],
+    [
+      "coin",
+      "kit",
+      3
+    ]
+  ],
+  "switch_edges": {
+    "K0-00": [
+      "frame",
+      "mirror",
+      3
+    ],
+    "K0-10": [
+      "scale",
+      "coin",
+      2
+    ]
+  },
+  "witnesses": [
+    {
+      "frame": 43,
+      "scale": 41,
+      "coin": 43,
+      "kit": 46,
+      "hat": 54,
+      "jacket": 1,
+      "piano": 4,
+      "tray": 1,
+      "dress": 9,
+      "mirror": 100,
+      "bag": 105,
+      "net": 111
+    },
+    {
+      "frame": 43,
+      "scale": 41,
+      "coin": 43,
+      "kit": 46,
+      "hat": 54,
+      "jacket": 1,
+      "piano": 4,
+      "tray": 1,
+      "dress": 9,
+      "mirror": 101,
+      "bag": 106,
+      "net": 112
+    }
+  ]
+}

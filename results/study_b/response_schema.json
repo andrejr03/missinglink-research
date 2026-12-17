@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Judge response, one object per item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "answer", "p_yes", "clarity", "issue", "facts", "why", "solution", "assignments"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^Q[0-9]{3}$"},
+    "answer": {"enum": ["YES", "NO", "ABSTAIN"]},
+    "p_yes": {"type": "number", "minimum": 0, "maximum": 1},
+    "clarity": {"enum": ["CLEAR", "MINOR", "UNCLEAR"]},
+    "issue": {"enum": ["NONE", "AMBIGUITY", "CONTRADICTION", "OTHER"]},
+    "issue_note": {"type": "string", "minLength": 1},
+    "facts": {"type": "array", "items": {"type": "string", "pattern": "^[a-z]+(-[a-z]+)?$"}},
+    "why": {"type": "string", "minLength": 1, "maxLength": 400},
+    "solution": {"type": ["integer", "null"]},
+    "assignments": {
+      "oneOf": [
+        {"type": "null"},
+        {"type": "array", "minItems": 2, "maxItems": 2,
+         "items": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "integer"}}}
+      ]
+    },
+    "unable": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {"if": {"properties": {"answer": {"const": "ABSTAIN"}}}, "then": {"required": ["unable"]},
+     "else": {"properties": {"facts": {"minItems": 1}}}},
+    {"if": {"properties": {"issue": {"const": "NONE"}}}, "else": {"required": ["issue_note"]}},
+    {"if": {"properties": {"answer": {"const": "YES"}}}, "else": {"properties": {"solution": {"type": "null"}}}},
+    {"if": {"properties": {"answer": {"const": "NO"}}}, "else": {"properties": {"assignments": {"type": "null"}}}}
+  ]
+}

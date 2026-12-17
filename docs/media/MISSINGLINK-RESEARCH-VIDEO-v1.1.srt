@@ -1,0 +1,261 @@
+1
+00:00:00,800 --> 00:00:04,817
+A linear probe reads a language
+model’s internal activity,
+
+2
+00:00:04,850 --> 00:00:07,940
+and is often taken to show
+what the model represents.
+
+3
+00:00:08,040 --> 00:00:10,557
+But when a probe responds
+to a prompt edit,
+
+4
+00:00:10,590 --> 00:00:12,882
+is it detecting meaningful information,
+
+5
+00:00:12,915 --> 00:00:15,120
+or exploiting a superficial cue?
+
+6
+00:00:15,220 --> 00:00:18,992
+MissingLink asks: can
+sensitivity to a cue rise,
+
+7
+00:00:19,025 --> 00:00:20,567
+without immediately destroying
+
+8
+00:00:20,600 --> 00:00:22,370
+discrimination of the target?
+
+9
+00:00:22,920 --> 00:00:24,239
+Facts about a small shop
+
+10
+00:00:24,272 --> 00:00:26,540
+fix some prices, but not others.
+
+11
+00:00:26,640 --> 00:00:28,907
+The pot is linked to a stated price,
+
+12
+00:00:28,940 --> 00:00:30,860
+so it must cost 40 dollars.
+
+13
+00:00:30,960 --> 00:00:32,360
+The shoe is not.
+
+14
+00:00:32,460 --> 00:00:35,400
+Change its price, and
+every fact still holds.
+
+15
+00:00:35,500 --> 00:00:38,902
+So the correct answer depends
+on how the facts connect,
+
+16
+00:00:38,935 --> 00:00:40,690
+not on superficial wording.
+
+17
+00:00:41,240 --> 00:00:46,069
+The study passed 59,136 distinct prompts
+
+18
+00:00:46,102 --> 00:00:49,570
+through Qwen 2.5, a small language model.
+
+19
+00:00:49,670 --> 00:00:52,774
+Linear probes were trained
+to tell solvable prompts
+
+20
+00:00:52,808 --> 00:00:54,430
+from unsolvable ones.
+
+21
+00:00:54,530 --> 00:00:56,847
+Only one thing varied in training:
+
+22
+00:00:56,880 --> 00:00:59,634
+how often a harmless wording edit agreed
+
+23
+00:00:59,668 --> 00:01:01,050
+with the correct answer.
+
+24
+00:01:01,600 --> 00:01:04,182
+With balanced training,
+the probe ranks solvable
+
+25
+00:01:04,215 --> 00:01:09,950
+above unsolvable prompts
+at 0.698. Chance is 0.5.
+
+26
+00:01:10,050 --> 00:01:14,307
+At 75 per cent agreement, it
+responds strongly to the edit,
+
+27
+00:01:14,340 --> 00:01:18,420
+yet its ranking barely falls, to 0.679.
+
+28
+00:01:18,520 --> 00:01:22,752
+At 100 per cent, ranking drops to 0.513,
+
+29
+00:01:22,785 --> 00:01:24,010
+close to chance.
+
+30
+00:01:24,110 --> 00:01:26,037
+So cue sensitivity rose,
+
+31
+00:01:26,070 --> 00:01:28,600
+while most target discrimination remained.
+
+32
+00:01:28,700 --> 00:01:29,782
+The alignment effect
+
+33
+00:01:29,815 --> 00:01:32,320
+replicates and extends earlier work.
+
+34
+00:01:32,870 --> 00:01:35,822
+A matched intervention
+changes only two tokens,
+
+35
+00:01:35,855 --> 00:01:37,247
+from weight to price.
+
+36
+00:01:37,280 --> 00:01:39,390
+The correct answer stays the same.
+
+37
+00:01:39,490 --> 00:01:43,857
+After perfect alignment, the
+ranking contrast is 0.48,
+
+38
+00:01:43,890 --> 00:01:48,700
+but the score moves by only
+0.04 standard deviations.
+
+39
+00:01:48,800 --> 00:01:51,957
+And a control that only
+counts name pairs in the text,
+
+40
+00:01:51,990 --> 00:01:55,120
+and never sees the model,
+also shows the effect.
+
+41
+00:01:55,220 --> 00:01:59,000
+Probe sensitivity alone is
+not evidence of reasoning.
+
+42
+00:01:59,550 --> 00:02:02,127
+A second study asked two language models
+
+43
+00:02:02,160 --> 00:02:06,510
+to judge 256 prompts,
+and prove each answer.
+
+44
+00:02:06,610 --> 00:02:10,150
+Both evaluators classified
+every prompt correctly.
+
+45
+00:02:10,250 --> 00:02:13,690
+But exact arithmetic
+exposed an invalid proof.
+
+46
+00:02:13,790 --> 00:02:17,240
+Evaluator B’s counterexample
+leaves out the pen.
+
+47
+00:02:17,340 --> 00:02:19,279
+Add the pen, and the stated facts
+
+48
+00:02:19,312 --> 00:02:21,270
+force its price below zero.
+
+49
+00:02:21,370 --> 00:02:24,810
+Correct answers do not
+guarantee valid evidence.
+
+50
+00:02:25,360 --> 00:02:29,660
+So report cue sensitivity together
+with target discrimination.
+
+51
+00:02:29,760 --> 00:02:32,710
+Inspect score shifts
+beside ranking effects.
+
+52
+00:02:32,810 --> 00:02:35,340
+Compare with text-only controls.
+
+53
+00:02:35,440 --> 00:02:39,170
+And verify the evidence,
+whatever the model’s confidence.
+
+54
+00:02:39,270 --> 00:02:42,077
+This work is exploratory: one small model,
+
+55
+00:02:42,110 --> 00:02:43,680
+and synthetic problems.
+
+56
+00:02:44,230 --> 00:02:46,807
+A probe can become sensitive to a cue,
+
+57
+00:02:46,840 --> 00:02:49,500
+and keep most of its
+target discrimination.
+
+58
+00:02:49,600 --> 00:02:51,332
+When the cue was always right,
+
+59
+00:02:51,365 --> 00:02:54,040
+target discrimination
+fell close to chance.

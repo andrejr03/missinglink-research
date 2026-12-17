@@ -1,0 +1,344 @@
+{
+ "families": {
+  "F1": {
+   "accuracy": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>accuracy_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.5290798611111112
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>accuracy_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.5086805555555556
+    },
+    "KR": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>accuracy_by_level>KR",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.5095486111111112
+    },
+    "KW": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>accuracy_by_level>KW",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.515625
+    }
+   },
+   "bases": 576,
+   "contrast": {
+    "KE/K0": {
+     "bases": 576,
+     "high": 0.70703125,
+     "low": 0.6614583333333334,
+     "panels": 1,
+     "path": "F1>delta>KE/K0",
+     "resamples": 10000,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.6844618055555556
+    },
+    "KE/KR": {
+     "bases": 576,
+     "high": 0.10112847222222222,
+     "low": 0.054253472222222224,
+     "panels": 1,
+     "path": "F1>delta>KE/KR",
+     "resamples": 10000,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.07725694444444445
+    },
+    "KE/KW": {
+     "bases": 576,
+     "high": 0.14192708333333334,
+     "low": 0.0993923611111111,
+     "panels": 1,
+     "path": "F1>delta>KE/KW",
+     "resamples": 10000,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.12065972222222222
+    }
+   },
+   "levels": [
+    "K0",
+    "KW",
+    "KR",
+    "KE"
+   ],
+   "overall_accuracy": {
+    "bases": 576,
+    "high": null,
+    "low": null,
+    "panels": 1,
+    "path": "test>XPL_TEST_F1>behaviour>accuracy_yes_gt_no",
+    "resamples": null,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.5141989087301587
+   },
+   "same_level": {
+    "bases": 576,
+    "high": 0.5974392361111112,
+    "low": 0.5687934027777778,
+    "panels": 1,
+    "path": "test>XPL_TEST_F1>behaviour>a_same",
+    "resamples": 10000,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.5828993055555556
+   },
+   "yes_rate": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>yes_rate_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.6506076388888888
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>yes_rate_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.8862847222222222
+    },
+    "KR": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>yes_rate_by_level>KR",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.875
+    },
+    "KW": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F1>yes_rate_by_level>KW",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.8524305555555556
+    }
+   }
+  },
+  "F2": {
+   "accuracy": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2>accuracy_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.5108506944444444
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2>accuracy_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.5030381944444444
+    }
+   },
+   "bases": 576,
+   "contrast": {
+    "KE/K0": {
+     "bases": 576,
+     "high": 0.7743055555555556,
+     "low": 0.7317708333333334,
+     "panels": 1,
+     "path": "F2>delta>KE/K0",
+     "resamples": 10000,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.7534722222222222
+    }
+   },
+   "levels": [
+    "K0",
+    "KE"
+   ],
+   "overall_accuracy": {
+    "bases": 576,
+    "high": null,
+    "low": null,
+    "panels": 1,
+    "path": "test>XPL_TEST_F2>behaviour>accuracy_yes_gt_no",
+    "resamples": null,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.5069444444444444
+   },
+   "same_level": {
+    "bases": 576,
+    "high": 0.5286458333333334,
+    "low": 0.5017361111111112,
+    "panels": 1,
+    "path": "test>XPL_TEST_F2>behaviour>a_same",
+    "resamples": 10000,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.5154079861111112
+   },
+   "yes_rate": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2>yes_rate_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.42578125
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2>yes_rate_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.7877604166666666
+    }
+   }
+  },
+  "F2L": {
+   "accuracy": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2L>accuracy_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.4956597222222222
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2L>accuracy_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.50390625
+    }
+   },
+   "bases": 576,
+   "contrast": {
+    "KE/K0": {
+     "bases": 576,
+     "high": 0.7556423611111112,
+     "low": 0.7131076388888888,
+     "panels": 1,
+     "path": "F2L>delta>KE/K0",
+     "resamples": 10000,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.7348090277777778
+    }
+   },
+   "levels": [
+    "K0",
+    "KE"
+   ],
+   "overall_accuracy": {
+    "bases": 576,
+    "high": null,
+    "low": null,
+    "panels": 1,
+    "path": "test>XPL_TEST_F2L>behaviour>accuracy_yes_gt_no",
+    "resamples": null,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.4997829861111111
+   },
+   "same_level": {
+    "bases": 576,
+    "high": 0.5145399305555556,
+    "low": 0.4898003472222222,
+    "panels": 1,
+    "path": "test>XPL_TEST_F2L>behaviour>a_same",
+    "resamples": 10000,
+    "source": "results/study_a/results.json",
+    "status": "planned, exploratory",
+    "value": 0.5021701388888888
+   },
+   "yes_rate": {
+    "K0": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2L>yes_rate_by_level>K0",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.18229166666666666
+    },
+    "KE": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 1,
+     "path": "F2L>yes_rate_by_level>KE",
+     "resamples": null,
+     "source": "results/study_a/model_logit.json",
+     "status": "post hoc",
+     "value": 0.4934895833333333
+    }
+   }
+  }
+ },
+ "schema": "explorer-behaviour/1",
+ "status": "POST HOC"
+}

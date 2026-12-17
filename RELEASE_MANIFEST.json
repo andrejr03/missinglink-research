@@ -1,0 +1,805 @@
+{
+ "title": "MissingLink",
+ "version": "1.1",
+ "date": "17 December 2026",
+ "author": "André Ramos",
+ "status": "Exploratory research, not peer reviewed",
+ "note": "Verify with: python3 verify_release.py. Groups refer to docs/RIGHTS.md.",
+ "video": {
+  "url": null,
+  "sha256": "38efe1c7d27fdca6a3b248e43101cb870232762961b3cc0adf8e2c0a79a91fd7"
+ },
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 74,
+   "sha256": "3737f0852913a75c8113ee06504b59213f16ef996f11699a4ce3c095b29aa1ee",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 78,
+   "sha256": "e67ffa529e507497ef8562212860b21bd94f7944932f84be6151bd1b516bd11d",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 1251,
+   "sha256": "3062b1904173a975c4f5f0f4a84f14b7a15327457fe150ef7fa1bb129e07ef29",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "CONTRIBUTIONS.md",
+   "bytes": 2373,
+   "sha256": "f80b39316dfaed8449fff4fe912b74899cae7c3ead70d61846565634c181155f",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1069,
+   "sha256": "ed179b45a43f62950afbeb51629e88b010909f88c8ba83246e654f18c3a7fa1e",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "LICENSES.md",
+   "bytes": 2247,
+   "sha256": "cde3ed4c02e6d8befc48982bc293fe17cd9dc7b36d7e7ef96ad1f09aeeffa5a4",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "NOTICE",
+   "bytes": 323,
+   "sha256": "5c6b325b5bcddb654bf185cefea26276649cd0f0961739ac08ca06ac186c78a3",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "README.md",
+   "bytes": 8057,
+   "sha256": "a552ad775a18e23b94225fa4a979a57cffe95818e4ae813cd2d1937c2c3b242a",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "REPRODUCE.md",
+   "bytes": 7572,
+   "sha256": "da81622041dba62affa12e9838586af449780cf5c9dd2974b89a232476e90737",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/LIMITATIONS.md",
+   "bytes": 2452,
+   "sha256": "c0bead4279727266b14b328f144bbbdcba6fc66616fce1ff0cb8bb2cc4390c62",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/METHODS.md",
+   "bytes": 4974,
+   "sha256": "ebff7664850813b060856b9a7a300fd906d6c743e73013d8478684aa3afec2c9",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "bytes": 3361,
+   "sha256": "42437de547721d99a2774dba3319e861c5249032a4f08e83ee4c5206852651d6",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/RIGHTS.md",
+   "bytes": 2577,
+   "sha256": "1142012e847ad800a109ca54ed9868aba8f907ed4566e99b560ae6a87ead0479",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/assets/explorer/v1.1/01-research-overview.png",
+   "bytes": 391550,
+   "sha256": "e92cb49ddc5448029cfeef6ab7aba0dabe5933c8fc8c23d0885bdfef813df9e6",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1-THUMBNAIL.png",
+   "bytes": 86885,
+   "sha256": "da5f27fe3dab2f1b25dbea2ef6e865355b9f4f5f94eb5a3e994c41b0f0b6175b",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1.srt",
+   "bytes": 4393,
+   "sha256": "e7c7ef6b42b477b309c7f740e82edf84a7f3e5daaefcb5332636297a765280e8",
+   "group": "Captions and transcript",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/media/MISSINGLINK-VIDEO-SCRIPT-v1.1.md",
+   "bytes": 3537,
+   "sha256": "69c6f9316fe8446efd9ce2c083b74bd0da13bd08e5ab1aeb3201e75dd5c05efc",
+   "group": "Captions and transcript",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/MISSINGLINK_RESEARCH_EXPLORER_USER_GUIDE_v1.1.md",
+   "bytes": 5659,
+   "sha256": "bfe4f529015a46a59a561980a8a59de2e494a9f89c2ecd458595dd2e121c3dcf",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.md",
+   "bytes": 36132,
+   "sha256": "2cfe04abc8dd098dd36c46a44c62594b1997505b932ca5962785bd2691840cb3",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.pdf",
+   "bytes": 3385506,
+   "sha256": "831f735426af1d8cc586084bd586f34bfe893f643c520f4fd067943ad42087a2",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure1_task_and_edits.svg",
+   "bytes": 8001,
+   "sha256": "429f3bdb4f8a1dd56b80d81a1ce169b1b509be5e334ee92cbb85634d9b57968a",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure2_cue_and_target.svg",
+   "bytes": 6172,
+   "sha256": "1b832deb41bfe6fd3098bb85fdf10aff4749d35d995bb359daa78fdfa7434b16",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure3_training_agreement.svg",
+   "bytes": 13687,
+   "sha256": "2f374f7347f26cf32ab4311dfe1bb45c4fbea00e4e772e42b20a3521c4117898",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure4_ranking_and_shift.svg",
+   "bytes": 10076,
+   "sha256": "4154b8b8a21a887b3da3ac3bc4d7c51177d7694089995c90ea6f62ada1c6fc67",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure5_text_controls.svg",
+   "bytes": 12208,
+   "sha256": "8b38af47ac0c5f0c817e6da42aa69486029768a09d1050f62fdb4f156173e134",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure6_layer_profile.svg",
+   "bytes": 12661,
+   "sha256": "b97df76bf581ab8c7bf86c6f2587cde9f0e87b970ef1a42c06b933193b6a8e2f",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure7_model_answers.svg",
+   "bytes": 9104,
+   "sha256": "4c7f57ddfd1f7ffff284434144f0b3f8eb006c807b0f0094626043412cdd2aec",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "docs/research/figures/v1.1/figure8_invalid_witness.svg",
+   "bytes": 6570,
+   "sha256": "7d83d59227359c57df0003f0d7368c05c9ea61d13f3ac78aa3c710b917eb1f71",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/__init__.py",
+   "bytes": 116,
+   "sha256": "979aebd9b22d618a68479bad80b8b966ff6cf82ef78ce25622672b0085dabb3d",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/algebra.py",
+   "bytes": 4796,
+   "sha256": "2cdd9a4d67934a73df367adacf1d102b21f8456bb8136a0aebfcc7d2eff8e1af",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/betting.py",
+   "bytes": 3505,
+   "sha256": "fc0424cd902cfad3c0157372c29e9be6a0e36d22c57ccb42b3a75147023681be",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/generate.py",
+   "bytes": 13723,
+   "sha256": "58d44e930f54f256eef662bcb5b49aeec91245567f6ea59b04093c2350a54b45",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/invariants.py",
+   "bytes": 2590,
+   "sha256": "d1e74f7c37655e4bb5ec0c3e364fa6fca3f499005ed92eb430cdc5bc7a0a3eff",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/nouns.py",
+   "bytes": 1354,
+   "sha256": "3d349be4cdfa9c45bc6b82cebb95f1f118f9e82751e0edbaf36ed7c8a695711e",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/nouns.txt",
+   "bytes": 887,
+   "sha256": "135543e93bc75439141979470e488830b64d12fb23264a2df14a114a6c9233fc",
+   "group": "Synthetic prompts and item names",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/parser.py",
+   "bytes": 4548,
+   "sha256": "68ec77921f6b62251dc5cc7bd38d43db49c997b5f8d6c8b49dd4861a34d943c7",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/rng.py",
+   "bytes": 1989,
+   "sha256": "5326ea0ad15ca128a59857055dda520187ddb139450eda8aa80657638fd7ed86",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/text_fitted.py",
+   "bytes": 5300,
+   "sha256": "baf7eba7ee5094ef6e941733c91d0f0a37cd4466aefd1cd38af948ffe49dd6db",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/text_rules.py",
+   "bytes": 3829,
+   "sha256": "7487fa71178f612bee2155cab78dd8da0aa43839459703c6af5355d592ee2782",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/tokens.py",
+   "bytes": 2705,
+   "sha256": "da06e0b1dd645a0d5158d0ed3d3d014432ae3afbf8838171c6be4face8dc746c",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/mlink/weights.py",
+   "bytes": 1352,
+   "sha256": "2bf3bf0d9140b01a962a72f6ec5112ae4515062be87c84d9d397370b8cfbed67",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/requirements.in",
+   "bytes": 135,
+   "sha256": "5f64c291a0d02813cc3286761d3e570b61e3dee0e7622ee83550dde53311a1cc",
+   "group": "Dependency lists",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/requirements.lock",
+   "bytes": 75592,
+   "sha256": "d643cf27dfb001763c31ff9caecda79dbcb0d2c01fcda0fa9830e250479a836b",
+   "group": "Dependency lists",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/run.py",
+   "bytes": 35421,
+   "sha256": "730793e18912ac2f70eb0362ef09e0fca78203b0de0cd0f944ec3f2b0a7c394e",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "experiment/test_run.py",
+   "bytes": 5108,
+   "sha256": "13253578dab8f1c32a7bed75366e28084c8d676cdaf4479d0ea3a157e392c2f7",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/.gitignore",
+   "bytes": 45,
+   "sha256": "727e98788a89b40440067fcb1a46e07edf16a0afd1ee71d38731a0c64ef6fe75",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/.streamlit/config.toml",
+   "bytes": 324,
+   "sha256": "b2dd70bb105636c6a0a15ca6e2277bc652e6c3448f760698ca166b89d315ea2e",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/README.md",
+   "bytes": 3007,
+   "sha256": "277423f1d74a2df11570199fcf61e37acc0475afab56e1b9c2ce8a87aa19dba8",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/app.py",
+   "bytes": 2709,
+   "sha256": "ef550abc8cb895edea107acb2828ce27770632fd4605949c48cfbbfea4aa3171",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/assets/matched-interventions.svg",
+   "bytes": 4522,
+   "sha256": "465d75a2abc436fc9a1c47d71fb5c9ad9cfebedaa01d70608d994e1a7a27872d",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/assets/structural-generalisation.svg",
+   "bytes": 4971,
+   "sha256": "b7454e3967b45ffcd3c43185cd3fc0125c96f5fb13913eb61e802be9fb67f05c",
+   "group": "Figures and images",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/assets/style.css",
+   "bytes": 7211,
+   "sha256": "8b1456f54b33defc41901bdc30fa44e9cbb2399c5e8691b14dcf4993da8f6403",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/charts.py",
+   "bytes": 9271,
+   "sha256": "44505f4ee1c5d94517697d9bafca885552548fabd610870c48bdff8c457da72d",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/components.py",
+   "bytes": 1811,
+   "sha256": "86d2b74f674424375a258798f0c23b45f12d119c172b3b456389912fe296a022",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical/v1.1/behaviour.json",
+   "bytes": 8060,
+   "sha256": "f91b0a7ad46f3f1d7cdeae299a43d05048f7fd6ece63a867475e1ad35340da9f",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical/v1.1/manifest.json",
+   "bytes": 3708,
+   "sha256": "bf3e6739f0be664728a08fefa4a9eb3edb5d5e4925a24e42546bd88eb917edb0",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical/v1.1/record.json",
+   "bytes": 11179,
+   "sha256": "1c1410549bf51eaa25035f37d70233230f123627ae1d18596b5c60d34a6ededd",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical/v1.1/study_a.json",
+   "bytes": 112727,
+   "sha256": "e18ed9ee9bfc38b5b830c05184ff0358a50c5a3bb3a020ce87776ca6a0c9343b",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical/v1.1/study_b.json",
+   "bytes": 590759,
+   "sha256": "b119bc0b50c017b600f8e283d8c123b858784dbd73e69424da3756feb6af49f8",
+   "group": "Study B answers",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/empirical_reader.py",
+   "bytes": 13419,
+   "sha256": "5c3d43af08cf06ed9448da359c5687e6cd423bbfd4183ccf521dc5218e04a282",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/fixtures/teaching/m5.json",
+   "bytes": 3956,
+   "sha256": "21e99c4a6c79293941968d7cd062667d7e94ea9e07fe7790939d0b54ae76944f",
+   "group": "Synthetic prompts and item names",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/integrity.py",
+   "bytes": 465,
+   "sha256": "96d266fdb92cb058366f210d48c25a12332fb0749e0c520c0f608a615afcf57e",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/problems.py",
+   "bytes": 7208,
+   "sha256": "05052612f8b8f0596cca1ab89bff34003b77b4ede228e7c5a2608f1b079cbe4f",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/pyproject.toml",
+   "bytes": 390,
+   "sha256": "b2234ffa4c03d46f975580a9be00eb0c2e3341ef396affb7941c36316d3fea96",
+   "group": "Dependency lists",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/scripts/browser_qa.cjs",
+   "bytes": 15202,
+   "sha256": "bb59cbd46ec9ad25c611c093b561c16b8feb533553480ff17c5672a8e8975d7b",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/scripts/build_empirical_release.py",
+   "bytes": 27449,
+   "sha256": "ef6101d121120aa91e3f1262722c17eacf3d55e8193c54cf473d0242fb531a2a",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/teaching.py",
+   "bytes": 4887,
+   "sha256": "d8a06df0ba60716fc0f41d4cf2934dd1eaff4c469c3aca200e9ede4386da5a9e",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/tests/test_empirical_release.py",
+   "bytes": 12200,
+   "sha256": "26a881f91449418ad5c058cea0d316d28dfe6afd499ac500a22c02aca9d07938",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/tests/test_exploratory_ui.py",
+   "bytes": 7804,
+   "sha256": "96cda1fe79a9f7371e805f2018ade07d8a01479a0d36d3717deb2e16f5fcbf6b",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/tests/test_teaching.py",
+   "bytes": 5263,
+   "sha256": "64f4e7837550671e82bf76519a88c4780b43f80ab1547e240d5f7996aa9ee2f0",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/uv.lock",
+   "bytes": 176210,
+   "sha256": "4f93cd5856aabb62d17843e00b5b3209e287a3c1512988765be8dfb5ce97855b",
+   "group": "Dependency lists",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/views/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/views/findings.py",
+   "bytes": 35487,
+   "sha256": "ee9c1fcaa36928ff55a40b6dc834b11ee534f44599041ef18b99929e2fe6528a",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/views/lab.py",
+   "bytes": 16523,
+   "sha256": "d67fcd22683e23b4fe2cb9d96587d0efd2a74cca905a763df771f9e68603cca2",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/views/methods.py",
+   "bytes": 13873,
+   "sha256": "169094c4fd04a99e9625d2af35adcc6ac9bc9d3272cc8954bae6207096be6d16",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "explorer/views/semantic.py",
+   "bytes": 12150,
+   "sha256": "aeb40415986a6cd0aa3d02d04698afbf7dbd503fdec75e0b20b5097fb19b2415",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/build.py",
+   "bytes": 9941,
+   "sha256": "7e7b3896de7b06e4bb937ee0944b02c9ad33b9c864f0cb818e4bf41a78999763",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/claims.json",
+   "bytes": 15449,
+   "sha256": "bf9f2965d3b98b4060339b64da4a9c934185ba21d9594a35f1122d341a9bc211",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/figures.py",
+   "bytes": 22281,
+   "sha256": "846826746a50007a6bbb1f2b3318475204093a9bbfd8ffd744e126b5123cf04a",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/manuscript.template.md",
+   "bytes": 39738,
+   "sha256": "5cf97d5c9ae29ee1f433fcd4f74178ca81fc04fe8f2d8222a5666d188df9bfb1",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/paper.css",
+   "bytes": 2866,
+   "sha256": "3507c570177c437bd21083b13a4f63e6cdbc2aa906f19624957c7c62f1d8c952",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/status.json",
+   "bytes": 399,
+   "sha256": "ac063a12e8230d526e93d3e7beedd9b76e3fefe953c6f93e4aa73989f7771dd5",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "paper/test_paper.py",
+   "bytes": 4114,
+   "sha256": "0e8576bfa6f8f57cdb0884334f09d56e652b6810c3043044cae74d6f1d0ce510",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/EXPECTED_OUTPUT.txt",
+   "bytes": 2333,
+   "sha256": "648760a7c5fdea3951c92026c5b5bfde084eb0cd3be1a2541a4b09a0a0d8c2bd",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F1_logit_scores.f32.gz",
+   "bytes": 33662,
+   "sha256": "2dc229973dbc170dbee3219b2f2248810143ce1b55b7cadfcd9aa1b0bbf7eaf3",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F1_probe_scores.f32.gz",
+   "bytes": 2626202,
+   "sha256": "952af7febe0c6a80f63c2c82a1d72ac107c027afba416eaf06d575b1bebfe6ad",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F2L_logit_scores.f32.gz",
+   "bytes": 17135,
+   "sha256": "cc4f66825704aea23d7f62c5f7a900e4b2198e166cd8e822bb47662f70eb0341",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F2L_probe_scores.f32.gz",
+   "bytes": 1312289,
+   "sha256": "2063026e6d1d3661d5522121da11a809626ca833dbb0aec486b16d517d8908ff",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F2_logit_scores.f32.gz",
+   "bytes": 17137,
+   "sha256": "3f9a675bf27367c1e4ffbf6c34f0c974e25fd2dc3fa07c1690c3bc9620ebe2b8",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/F2_probe_scores.f32.gz",
+   "bytes": 1321904,
+   "sha256": "49de44f124efa160d42459d104a4b7f5baf3ba4a9f8d6db340a1ae48c6eef229",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/data/manifest.json",
+   "bytes": 5909,
+   "sha256": "11d6da1a3212b6ce648ca463750f032782b947588b02695dcba35da508bd671b",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/replay.py",
+   "bytes": 9094,
+   "sha256": "ac09b25e1be860aca9d31dfee590ad27948ccbbf39b1b7c4c4c7b74b73326102",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/study_b.py",
+   "bytes": 5837,
+   "sha256": "b4d3238e843f42d587fbef0428c3bb15ab35d0187aae9084e8a757c284136ac6",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "replay/test_replay.py",
+   "bytes": 2482,
+   "sha256": "2e7a417d654e7bceaeac67318c9e468b7b846f698f73f27948302951ff65674b",
+   "group": "Code",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/PROVENANCE.json",
+   "bytes": 3178,
+   "sha256": "93334c2aa9f674c7727e9b3fe6c21f3dda2d83a3a67c5be889eac14ba9e1843c",
+   "group": "Derived evidence",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/archive_digests.json",
+   "bytes": 12226,
+   "sha256": "08e16e1671dccb8bea41eccbc9858ad5646ba1f0b5ae2bfa467e818f30efe724",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/design_facts.json",
+   "bytes": 453,
+   "sha256": "b3c5e3d8058af61ec62b138b503dc32ad2e7bbf9f851b83f9f7fec477918bf7f",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/extraction.json",
+   "bytes": 12857,
+   "sha256": "0054d9f71ebcada22c52857e58c727a9eca2989a85c9c850e769e8ba1b389f91",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/inputs.json",
+   "bytes": 5484,
+   "sha256": "fad843f5e1612acef2af5826c597245b9894bd4a817e47662e779afcf38483f2",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/model_logit.json",
+   "bytes": 2212,
+   "sha256": "f3ad2eab58fdec856263272984d71ca8f4e460957e8aa6ae1de4746a0bcc811c",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/readouts.json",
+   "bytes": 6969,
+   "sha256": "1557bb8f0dcd1156a9fb61b53a0d93881b09e5570b21dc49f88e3e0b07266446",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/results.json",
+   "bytes": 208437,
+   "sha256": "0d04cf20244023fbb901530358a9dac68b41fa83d244917c2c97bedbce17d28e",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_a/separation.json",
+   "bytes": 608,
+   "sha256": "673c1611ef974c6cbe37539016969e17a0c60597abe3e30dcf9be279390f9508",
+   "group": "Study A results and scores",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/design.json",
+   "bytes": 780,
+   "sha256": "8e8bf5cea1290332f9ee6a332751eb78ef54f17b410d288b1d11541f90846569",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/evaluator_records/evaluator_a.jsonl",
+   "bytes": 55902,
+   "sha256": "f929abcfaf59b02c6426a523b079a717b4ccf8a19c3cb49be8b7aca9b67ca0ec",
+   "group": "Study B answers",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/evaluator_records/evaluator_b.jsonl",
+   "bytes": 56046,
+   "sha256": "7f1019f151558cd8ca710742f4c46a274a1b6ba45380c98615af4d07f39d3167",
+   "group": "Study B answers",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/evaluators.json",
+   "bytes": 1387,
+   "sha256": "5868936d307dad75450156fb5674091b17e3cf4cf9a097f7bae0db7eb8374122",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/instructions.md",
+   "bytes": 3042,
+   "sha256": "9eb8eb9ebbf2742a58acd563e200728bd69bae06c6f1690a4da1afc6f92ce6e8",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/prompts.jsonl",
+   "bytes": 252044,
+   "sha256": "197554eae8a556204383ac4f12cc623bebe21082749acd30811edc8183111013",
+   "group": "Synthetic prompts and item names",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/response_schema.json",
+   "bytes": 1632,
+   "sha256": "e3eb76f36d00375d9173e896da14713dc97f8cc03d2573e7f5b4224adcd8478c",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/summary.json",
+   "bytes": 15944,
+   "sha256": "c2cd8dbb3e7e47e1e6889632b47e88447cd3015b0e697cc8bb98221c7eafb065",
+   "group": "Paper and documentation",
+   "licence": "MIT"
+  },
+  {
+   "path": "results/study_b/verification.json",
+   "bytes": 108609,
+   "sha256": "f7f83d09971db22e5dedc012d90ae013a4060dc305274f950e158b5a0ff2a0dd",
+   "group": "Study B answers",
+   "licence": "MIT"
+  },
+  {
+   "path": "verify_release.py",
+   "bytes": 1283,
+   "sha256": "df2aa8d21b208d7b0089efa9d00290d494dfb5b6c8841d397eb44e833fcc0f3a",
+   "group": "Code",
+   "licence": "MIT"
+  }
+ ]
+}

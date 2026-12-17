@@ -1,0 +1,40 @@
+{
+ "items": 256,
+ "bases": 52,
+ "batches": 8,
+ "items_per_batch": 32,
+ "items_by_family": {
+  "F1": 96,
+  "F2": 96,
+  "F2L": 64
+ },
+ "items_by_family_and_class": {
+  "F1 determinate": 48,
+  "F1 indeterminate": 48,
+  "F2 determinate": 48,
+  "F2 indeterminate": 48,
+  "F2L determinate": 32,
+  "F2L indeterminate": 32
+ },
+ "items_by_family_and_level": {
+  "F1 K0": 24,
+  "F1 KE": 24,
+  "F1 KR": 24,
+  "F1 KW": 24,
+  "F2 K0": 48,
+  "F2 KE": 48,
+  "F2L K0": 32,
+  "F2L KE": 32
+ },
+ "items_by_stratum": {
+  "F1 d2/cut1": 32,
+  "F1 d3/cut1": 32,
+  "F1 d3/cut2": 32,
+  "F2 s1/m1": 32,
+  "F2 s1/m2": 32,
+  "F2 s2/m1": 32,
+  "F2L s2/m3": 32,
+  "F2L s3/m2": 32
+ },
+ "selection": "Bases were drawn within strata from the Study A test sets by a fixed pseudorandom rule before any judgment."
+}

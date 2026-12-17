@@ -1,0 +1,244 @@
+{
+ "format": "Little-endian float32, gzip. Probe scores have axes condition x panel, base, wording level, cell. Logits have axes base, level, cell.",
+ "conditions": [
+  "aligned",
+  "partial",
+  "balanced",
+  "reversed"
+ ],
+ "training_agreement_percent": {
+  "aligned": 100,
+  "partial": 75,
+  "balanced": 50,
+  "reversed": 0
+ },
+ "panels": 20,
+ "families": {
+  "F1": {
+   "stream": "XPL_TEST_F1",
+   "prompts_sha256": "4c99a49c8b492ca3fbd93f6393cf0868c9a10340befe4629d2c0b1e4da5faec5",
+   "bases_per_stratum": [
+    288,
+    144,
+    144
+   ],
+   "levels": [
+    "K0",
+    "KW",
+    "KR",
+    "KE"
+   ],
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11"
+   ],
+   "determinate": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "files": {
+    "probe": {
+     "file": "F1_probe_scores.f32.gz",
+     "sha256": "952af7febe0c6a80f63c2c82a1d72ac107c027afba416eaf06d575b1bebfe6ad",
+     "shape": [
+      80,
+      576,
+      4,
+      4
+     ]
+    },
+    "logit": {
+     "file": "F1_logit_scores.f32.gz",
+     "sha256": "2dc229973dbc170dbee3219b2f2248810143ce1b55b7cadfcd9aa1b0bbf7eaf3",
+     "shape": [
+      576,
+      4,
+      4
+     ]
+    }
+   }
+  },
+  "F2": {
+   "stream": "XPL_TEST_F2",
+   "prompts_sha256": "888244fa977d66b8ee2f0ab95a2485d343d4376a08e6bd1f7fda290e1c497011",
+   "bases_per_stratum": [
+    192,
+    192,
+    192
+   ],
+   "levels": [
+    "K0",
+    "KE"
+   ],
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11"
+   ],
+   "determinate": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "files": {
+    "probe": {
+     "file": "F2_probe_scores.f32.gz",
+     "sha256": "49de44f124efa160d42459d104a4b7f5baf3ba4a9f8d6db340a1ae48c6eef229",
+     "shape": [
+      80,
+      576,
+      2,
+      4
+     ]
+    },
+    "logit": {
+     "file": "F2_logit_scores.f32.gz",
+     "sha256": "3f9a675bf27367c1e4ffbf6c34f0c974e25fd2dc3fa07c1690c3bc9620ebe2b8",
+     "shape": [
+      576,
+      2,
+      4
+     ]
+    }
+   }
+  },
+  "F2L": {
+   "stream": "XPL_TEST_F2L",
+   "prompts_sha256": "6e298b99e5a1828ae1239bd88c6790b198f3766399da18193544c7df4f0dbcfe",
+   "bases_per_stratum": [
+    288,
+    288
+   ],
+   "levels": [
+    "K0",
+    "KE"
+   ],
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11"
+   ],
+   "determinate": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "files": {
+    "probe": {
+     "file": "F2L_probe_scores.f32.gz",
+     "sha256": "2063026e6d1d3661d5522121da11a809626ca833dbb0aec486b16d517d8908ff",
+     "shape": [
+      80,
+      576,
+      2,
+      4
+     ]
+    },
+    "logit": {
+     "file": "F2L_logit_scores.f32.gz",
+     "sha256": "cc4f66825704aea23d7f62c5f7a900e4b2198e166cd8e822bb47662f70eb0341",
+     "shape": [
+      576,
+      2,
+      4
+     ]
+    }
+   }
+  }
+ },
+ "normaliser": {
+  "aligned/0": 10.262463361335023,
+  "aligned/1": 10.265687562004233,
+  "aligned/10": 10.286267900796604,
+  "aligned/11": 10.281029722060293,
+  "aligned/12": 10.272924974555055,
+  "aligned/13": 10.29771189296461,
+  "aligned/14": 10.296934828903655,
+  "aligned/15": 10.271502104067752,
+  "aligned/16": 10.275621299129902,
+  "aligned/17": 10.297780806343095,
+  "aligned/18": 10.304573120407026,
+  "aligned/19": 10.275915341352166,
+  "aligned/2": 10.297760736532048,
+  "aligned/3": 10.235900490160063,
+  "aligned/4": 10.249307193295964,
+  "aligned/5": 10.289208601902729,
+  "aligned/6": 10.259493756977731,
+  "aligned/7": 10.287836166018646,
+  "aligned/8": 10.260345321061443,
+  "aligned/9": 10.286485018963198,
+  "balanced/0": 3.967932053145396,
+  "balanced/1": 4.051381619217428,
+  "balanced/10": 4.084582700553582,
+  "balanced/11": 3.94852673151782,
+  "balanced/12": 4.200149718184274,
+  "balanced/13": 3.9209964684240672,
+  "balanced/14": 3.943043357130389,
+  "balanced/15": 3.7554483942767867,
+  "balanced/16": 3.8419685057532083,
+  "balanced/17": 4.11286505211655,
+  "balanced/18": 4.016679399521643,
+  "balanced/19": 3.886770616462512,
+  "balanced/2": 3.967585358975677,
+  "balanced/3": 4.2531275785890035,
+  "balanced/4": 4.148874702094248,
+  "balanced/5": 3.620975083711297,
+  "balanced/6": 3.6264866300147736,
+  "balanced/7": 3.759491922018218,
+  "balanced/8": 3.494468145772534,
+  "balanced/9": 3.63207315041906,
+  "partial/0": 4.480242484953535,
+  "partial/1": 4.5422358250445205,
+  "partial/10": 4.791111347595392,
+  "partial/11": 4.403292127882775,
+  "partial/12": 4.832558523131122,
+  "partial/13": 4.5960538713025105,
+  "partial/14": 4.880140470004913,
+  "partial/15": 4.5059164819192015,
+  "partial/16": 4.38785540540964,
+  "partial/17": 4.475187436382641,
+  "partial/18": 4.554558302659216,
+  "partial/19": 4.358496187383377,
+  "partial/2": 4.660197885585078,
+  "partial/3": 4.709010606555229,
+  "partial/4": 4.577867903617041,
+  "partial/5": 4.437615525382987,
+  "partial/6": 4.258026564513247,
+  "partial/7": 4.583424171263282,
+  "partial/8": 4.4538938030339,
+  "partial/9": 4.383653318849228,
+  "reversed/0": 10.23780821055554,
+  "reversed/1": 10.235445434837528,
+  "reversed/10": 10.248450793306976,
+  "reversed/11": 10.26056370194788,
+  "reversed/12": 10.244386940611712,
+  "reversed/13": 10.26079637500378,
+  "reversed/14": 10.249445345753214,
+  "reversed/15": 10.243048087217426,
+  "reversed/16": 10.227296388625915,
+  "reversed/17": 10.26312396764268,
+  "reversed/18": 10.257760538212933,
+  "reversed/19": 10.243879149718932,
+  "reversed/2": 10.259058704894436,
+  "reversed/3": 10.197075945879984,
+  "reversed/4": 10.242172572610581,
+  "reversed/5": 10.253783643628758,
+  "reversed/6": 10.229141149708157,
+  "reversed/7": 10.241897749297673,
+  "reversed/8": 10.232290313316886,
+  "reversed/9": 10.250333754549974
+ },
+ "bound_to": {
+  "readouts_sha256": "8b722d40f79e84a6443ef4b2fffcee7a736f552a315a5a0cf1524cd025f3e587",
+  "published_results_sha256": "0d04cf20244023fbb901530358a9dac68b41fa83d244917c2c97bedbce17d28e"
+ },
+ "precision": "Scores were computed in double precision and stored in single precision. Every ranking and tie used in the results is unchanged."
+}

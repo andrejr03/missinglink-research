@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 236" width="680" height="236" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Ranking contrast beside score shift, F1</title>
+<desc>The aligned probe's matched contrasts are 0.48 and 0.15 in rank but 0.04 and 0.01 standard deviations in score.</desc>
+<rect width="680" height="236" fill="#ffffff"/>
+<rect x="145.5" y="9.5" width="9.0" height="9.0" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="160.0" y="18.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">100 % agreement</text>
+<path d="M322.0 7.9L328.1 14.0L322.0 20.1L315.9 14.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="332.0" y="18.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">75 %</text>
+<circle cx="412.0" cy="14.0" r="4.5" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="422.0" y="18.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">50 % (balanced)</text>
+<text x="130.0" y="44.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="3" paint-order="stroke">Raw ranking contrast Δ (−1 to 1)</text>
+<line x1="166.2" y1="54.0" x2="166.2" y2="208.0" stroke="#a8a8a8" stroke-width="1.0"/>
+<text x="166.2" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0</text>
+<line x1="256.5" y1="54.0" x2="256.5" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="256.5" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.5</text>
+<line x1="346.9" y1="54.0" x2="346.9" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="346.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="346.9" y1="68.0" x2="346.9" y2="68.0" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="342.9" y="64.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="337.9" y="72.0" font-size="10.5" fill="#191919" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">1.00</text>
+<text x="118.0" y="80.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">Whole edit</text>
+<text x="118.0" y="94.0" font-size="10.5" fill="#5c5c5c" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">KE/K0</text>
+<line x1="277.1" y1="82.0" x2="285.2" y2="82.0" stroke="#c9480f" stroke-width="2"/>
+<path d="M281.3 76.6L286.7 82.0L281.3 87.4L275.9 82.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="293.2" y="86.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.64</text>
+<line x1="160.3" y1="96.0" x2="170.0" y2="96.0" stroke="#00785e" stroke-width="2"/>
+<circle cx="165.2" cy="96.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="178.0" y="100.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.01</text>
+<line x1="247.6" y1="120.0" x2="258.3" y2="120.0" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="248.9" y="116.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="266.3" y="124.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.48</text>
+<text x="118.0" y="132.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">Price vs weight</text>
+<text x="118.0" y="146.0" font-size="10.5" fill="#5c5c5c" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">KE/KW</text>
+<line x1="140.0" y1="134.0" x2="167.6" y2="134.0" stroke="#c9480f" stroke-width="2"/>
+<path d="M154.4 128.6L159.8 134.0L154.4 139.4L149.0 134.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="175.6" y="138.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.07</text>
+<line x1="135.2" y1="148.0" x2="163.3" y2="148.0" stroke="#00785e" stroke-width="2"/>
+<circle cx="149.5" cy="148.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="171.3" y="152.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.09</text>
+<line x1="187.1" y1="172.0" x2="197.9" y2="172.0" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="188.4" y="168.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="205.9" y="176.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.15</text>
+<text x="118.0" y="184.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">New vs restated</text>
+<text x="118.0" y="198.0" font-size="10.5" fill="#5c5c5c" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">KE/KR</text>
+<line x1="144.2" y1="186.0" x2="159.3" y2="186.0" stroke="#c9480f" stroke-width="2"/>
+<path d="M152.0 180.6L157.4 186.0L152.0 191.4L146.6 186.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="167.3" y="190.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.08</text>
+<line x1="150.2" y1="200.0" x2="161.1" y2="200.0" stroke="#00785e" stroke-width="2"/>
+<circle cx="155.4" cy="200.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="169.1" y="204.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.06</text>
+<text x="420.0" y="44.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="3" paint-order="stroke">Mean score shift (standard deviations)</text>
+<line x1="452.9" y1="54.0" x2="452.9" y2="208.0" stroke="#a8a8a8" stroke-width="1.0"/>
+<text x="452.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0</text>
+<line x1="499.9" y1="54.0" x2="499.9" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="499.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.5</text>
+<line x1="546.9" y1="54.0" x2="546.9" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="546.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">1</text>
+<line x1="593.9" y1="54.0" x2="593.9" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="593.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">1.5</text>
+<line x1="640.9" y1="54.0" x2="640.9" y2="208.0" stroke="#e6e6e6" stroke-width="1.0"/>
+<text x="640.9" y="224.0" font-size="10.5" fill="#5c5c5c" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">2</text>
+<rect x="636.2" y="64.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="631.2" y="72.0" font-size="10.5" fill="#191919" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">1.99</text>
+<path d="M542.9 76.6L548.3 82.0L542.9 87.4L537.5 82.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="550.9" y="86.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.96</text>
+<circle cx="452.9" cy="96.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="460.9" y="100.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.00</text>
+<rect x="452.5" y="116.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="464.5" y="124.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.04</text>
+<path d="M445.0 128.6L450.4 134.0L445.0 139.4L439.6 134.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="453.0" y="138.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.08</text>
+<circle cx="440.1" cy="148.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="448.1" y="152.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.14</text>
+<rect x="449.9" y="168.0" width="8" height="8" fill="#1f6fd1" stroke="#ffffff" stroke-width="1.5"/>
+<text x="461.9" y="176.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.01</text>
+<path d="M444.0 180.6L449.4 186.0L444.0 191.4L438.6 186.0Z" fill="#c9480f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="452.0" y="190.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.09</text>
+<circle cx="445.1" cy="200.0" r="4" fill="#00785e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="453.1" y="204.0" font-size="10.5" fill="#191919" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="3" paint-order="stroke">−0.08</text>
+</svg>

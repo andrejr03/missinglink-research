@@ -1,0 +1,25 @@
+{
+ "arms": {
+  "aligned": {
+   "mean_absolute_distance": 0.04789590728299974,
+   "mean_signed_distance": 0.0017545319267562756,
+   "median_absolute_distance": 0.038044622504746384
+  },
+  "decorrelated": {
+   "mean_absolute_distance": 0.8868874142449547,
+   "mean_signed_distance": 0.5142673868181976,
+   "median_absolute_distance": 0.7024857192005607
+  },
+  "partial": {
+   "mean_absolute_distance": 0.7526072378244535,
+   "mean_signed_distance": 0.40313015048337797,
+   "median_absolute_distance": 0.5917782679900128
+  }
+ },
+ "levels": [
+  "K0",
+  "KE"
+ ],
+ "status": "POST HOC",
+ "stream": "XPL_TEST_F1"
+}

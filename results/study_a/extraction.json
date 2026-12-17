@@ -1,0 +1,749 @@
+{
+ "train": {
+  "prompts": 33792,
+  "batch": 256,
+  "extraction": {
+   "arithmetic": "float32",
+   "attention": "sdpa, causal, no padding",
+   "chip": "Apple M2",
+   "device": "mps",
+   "files": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+   },
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "numpy": "2.5.5",
+   "python": "3.14.7",
+   "quantised": false,
+   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+   "torch": "2.11.0",
+   "transformers": "5.27.1",
+   "weights": "bfloat16, exact"
+  },
+  "shards": [
+   {
+    "stream": "XPL_DEV_F1",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_DEV_F1",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_DEV_F1",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P0",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P0",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P0",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P1",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P1",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P1",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P2",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P2",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P2",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P3",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P3",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P3",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P4",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P4",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P4",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P5",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P5",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P5",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P6",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P6",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P6",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P7",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P7",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P7",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P8",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P8",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P8",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P9",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P9",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P9",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P10",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P10",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P10",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P11",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P11",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P11",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P12",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P12",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P12",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P13",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P13",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P13",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P14",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P14",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P14",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P15",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P15",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P15",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P16",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P16",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P16",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P17",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P17",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P17",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P18",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P18",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P18",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P19",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P19",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TRAIN_P19",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_REF_F2",
+    "start": 0,
+    "rows": 512,
+    "tokens": 93696
+   },
+   {
+    "stream": "XPL_REF_F2",
+    "start": 512,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_REF_F2",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 104960
+   }
+  ]
+ },
+ "test": {
+  "prompts": 25344,
+  "batch": 256,
+  "extraction": {
+   "arithmetic": "float32",
+   "attention": "sdpa, causal, no padding",
+   "chip": "Apple M2",
+   "device": "mps",
+   "files": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+   },
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "numpy": "2.5.5",
+   "python": "3.14.7",
+   "quantised": false,
+   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+   "torch": "2.11.0",
+   "transformers": "5.27.1",
+   "weights": "bfloat16, exact"
+  },
+  "shards": [
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 0,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 512,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 1536,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 2048,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 2560,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 3072,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 3584,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 4096,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 4608,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 5120,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 5632,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 6144,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 6656,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 7168,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 7680,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 8192,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 8704,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 9216,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 9728,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 10240,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 10752,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 11264,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 11776,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 12288,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 12800,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 13312,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 13824,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 14336,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 14848,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 15360,
+    "rows": 512,
+    "tokens": 92160
+   },
+   {
+    "stream": "XPL_TEST_F1",
+    "start": 15872,
+    "rows": 256,
+    "tokens": 46080
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 0,
+    "rows": 512,
+    "tokens": 93696
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 512,
+    "rows": 512,
+    "tokens": 93696
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 93696
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 1536,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 2048,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 2560,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 3072,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 3584,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2",
+    "start": 4096,
+    "rows": 512,
+    "tokens": 104960
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 0,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 512,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 1024,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 1536,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 2048,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 2560,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 3072,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 3584,
+    "rows": 512,
+    "tokens": 127488
+   },
+   {
+    "stream": "XPL_TEST_F2L",
+    "start": 4096,
+    "rows": 512,
+    "tokens": 127488
+   }
+  ]
+ },
+ "note": "The extraction records list the boundaries of every activation shard. They do not contain a content digest for each shard. Digests measured later are in archive_digests.json."
+}

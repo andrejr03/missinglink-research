@@ -1,0 +1,18 @@
+{
+ "bases": 5952,
+ "cells_with_equal_length_at_all_levels": 2304,
+ "differing_tokens": {
+  "KE/KR": {
+   "1": 2304
+  },
+  "KE/KW": {
+   "2": 2304
+  }
+ },
+ "distinct_prompts": 59136,
+ "f1_test_cells": 2304,
+ "input_format": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant\n",
+ "prompts": 59136,
+ "prompts_in_chat_format": 59136,
+ "system_message": "You are a helpful assistant."
+}

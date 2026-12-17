@@ -1,0 +1,612 @@
+{
+ "document": "docs/research/MISSINGLINK_RESEARCH_MANUSCRIPT_v1.1.md",
+ "sources_sha256": {
+  "results/study_a/results.json": "0d04cf20244023fbb901530358a9dac68b41fa83d244917c2c97bedbce17d28e",
+  "results/study_a/separation.json": "673c1611ef974c6cbe37539016969e17a0c60597abe3e30dcf9be279390f9508",
+  "results/study_a/design_facts.json": "b3c5e3d8058af61ec62b138b503dc32ad2e7bbf9f851b83f9f7fec477918bf7f",
+  "results/study_a/model_logit.json": "f3ad2eab58fdec856263272984d71ca8f4e460957e8aa6ae1de4746a0bcc811c",
+  "results/study_b/summary.json": "c2cd8dbb3e7e47e1e6889632b47e88447cd3015b0e697cc8bb98221c7eafb065"
+ },
+ "claims": [
+  {
+   "text": "0.642",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta>mean"
+  },
+  {
+   "text": "0.698",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated>mean"
+  },
+  {
+   "text": "0.679",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>partial>mean"
+  },
+  {
+   "text": "1.006",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>theta>mean"
+  },
+  {
+   "text": "0.513",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>aligned>mean"
+  },
+  {
+   "text": "−0.006",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>delta_decorrelated>mean"
+  },
+  {
+   "text": "0.698 (0.687, 0.710)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated"
+  },
+  {
+   "text": "0.637",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>delta_aligned>mean"
+  },
+  {
+   "text": "0.642 (0.615, 0.671)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta"
+  },
+  {
+   "text": "0.679 (0.669, 0.690)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>partial"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>delta_aligned>mean"
+  },
+  {
+   "text": "1.006 (0.979, 1.032)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>theta"
+  },
+  {
+   "text": "0.513 (0.503, 0.523)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>aligned"
+  },
+  {
+   "text": "59,136",
+   "kind": "n",
+   "source": "results/study_a/design_facts.json",
+   "path": "prompts"
+  },
+  {
+   "text": "5,952",
+   "kind": "n",
+   "source": "results/study_a/design_facts.json",
+   "path": "bases"
+  },
+  {
+   "text": "−0.006 (−0.032, 0.021)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>delta_decorrelated"
+  },
+  {
+   "text": "0.698",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated>mean"
+  },
+  {
+   "text": "0.642 (0.615, 0.671)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta"
+  },
+  {
+   "text": "0.679 (0.669, 0.690)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>partial"
+  },
+  {
+   "text": "0.019",
+   "kind": "diff",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated>mean;XPL_TEST_F1>a_same>partial>mean"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>delta_aligned>mean"
+  },
+  {
+   "text": "1.006 (0.979, 1.032)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>theta"
+  },
+  {
+   "text": "0.513 (0.503, 0.523)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>aligned"
+  },
+  {
+   "text": "0.529",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>reversed>mean"
+  },
+  {
+   "text": "−0.092",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KW>delta_decorrelated>mean"
+  },
+  {
+   "text": "−0.059",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KR>delta_decorrelated>mean"
+  },
+  {
+   "text": "0.480",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KW>delta_aligned>mean"
+  },
+  {
+   "text": "0.145",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KR>delta_aligned>mean"
+  },
+  {
+   "text": "0.642 (0.615, 0.671)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta"
+  },
+  {
+   "text": "1.006 (0.979, 1.032)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>theta"
+  },
+  {
+   "text": "1.99",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-K0"
+  },
+  {
+   "text": "0.027 (−0.038, 0.095)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/KW>theta"
+  },
+  {
+   "text": "0.572 (0.490, 0.652)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KW>theta"
+  },
+  {
+   "text": "0.04",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-KW"
+  },
+  {
+   "text": "−0.019 (−0.050, 0.014)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/KR>theta"
+  },
+  {
+   "text": "0.205 (0.161, 0.248)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/KR>theta"
+  },
+  {
+   "text": "0.01",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-KR"
+  },
+  {
+   "text": "1.99",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-K0"
+  },
+  {
+   "text": "0.04",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-KW"
+  },
+  {
+   "text": "0.01",
+   "kind": "shift",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>step_shift_normalised>aligned>KE-KR"
+  },
+  {
+   "text": "0.05",
+   "kind": "f",
+   "source": "results/study_a/separation.json",
+   "path": "arms>aligned>mean_absolute_distance"
+  },
+  {
+   "text": "0.89",
+   "kind": "f",
+   "source": "results/study_a/separation.json",
+   "path": "arms>decorrelated>mean_absolute_distance"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>NP>cue>KE/K0>theta>mean"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>NP>cue>KE/KW>theta>mean"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>NP>cue>KE/KR>theta>mean"
+  },
+  {
+   "text": "1.000",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>ND>a_same_decorrelated>mean"
+  },
+  {
+   "text": "0.872",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>NP>a_same_decorrelated>mean"
+  },
+  {
+   "text": "0.870",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>text_controls>QN>a_same_decorrelated>mean"
+  },
+  {
+   "text": "0.500",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>layer_profile>4>a_same_decorrelated>mean"
+  },
+  {
+   "text": "0.501",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>layer_profile>8>a_same_decorrelated>mean"
+  },
+  {
+   "text": "1.03",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>layer_profile>4>theta>KE/K0>mean"
+  },
+  {
+   "text": "1.04",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>layer_profile>8>theta>KE/K0>mean"
+  },
+  {
+   "text": "0.698 (0.687, 0.710)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated"
+  },
+  {
+   "text": "0.510 (0.502, 0.518)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>decorrelated"
+  },
+  {
+   "text": "0.501 (0.494, 0.508)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>decorrelated"
+  },
+  {
+   "text": "0.679 (0.669, 0.690)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>partial"
+  },
+  {
+   "text": "0.507 (0.499, 0.514)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>partial"
+  },
+  {
+   "text": "0.501 (0.494, 0.507)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>partial"
+  },
+  {
+   "text": "0.513 (0.503, 0.523)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>aligned"
+  },
+  {
+   "text": "0.512 (0.501, 0.522)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>aligned"
+  },
+  {
+   "text": "0.503 (0.493, 0.513)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>aligned"
+  },
+  {
+   "text": "0.529 (0.518, 0.540)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>reversed"
+  },
+  {
+   "text": "0.492 (0.481, 0.504)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>reversed"
+  },
+  {
+   "text": "0.498 (0.488, 0.508)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>reversed"
+  },
+  {
+   "text": "0.503 (0.491, 0.517)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>flipped"
+  },
+  {
+   "text": "0.501 (0.496, 0.506)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>flipped"
+  },
+  {
+   "text": "0.502 (0.498, 0.506)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>flipped"
+  },
+  {
+   "text": "0.494 (0.481, 0.508)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>a_same>ref_f2"
+  },
+  {
+   "text": "0.500 (0.487, 0.512)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>a_same>ref_f2"
+  },
+  {
+   "text": "0.583 (0.569, 0.597)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>behaviour>a_same"
+  },
+  {
+   "text": "0.515 (0.502, 0.529)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>behaviour>a_same"
+  },
+  {
+   "text": "0.502 (0.490, 0.515)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>behaviour>a_same"
+  },
+  {
+   "text": "0.975 (0.804, 1.147)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>probe>KE/K0>theta"
+  },
+  {
+   "text": "0.525 (0.368, 0.697)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>probe>KE/K0>theta"
+  },
+  {
+   "text": "0.475 (0.307, 0.630)",
+   "kind": "ci",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>probe>KE/K0>delta_decorrelated"
+  },
+  {
+   "text": "51.4",
+   "kind": "pct",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>behaviour>accuracy_yes_gt_no"
+  },
+  {
+   "text": "50.7",
+   "kind": "pct",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2>behaviour>accuracy_yes_gt_no"
+  },
+  {
+   "text": "50.0",
+   "kind": "pct",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F2L>behaviour>accuracy_yes_gt_no"
+  },
+  {
+   "text": "65",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F1>yes_rate_by_level>K0"
+  },
+  {
+   "text": "89",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F1>yes_rate_by_level>KE"
+  },
+  {
+   "text": "43",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F2>yes_rate_by_level>K0"
+  },
+  {
+   "text": "79",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F2>yes_rate_by_level>KE"
+  },
+  {
+   "text": "18",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F2L>yes_rate_by_level>K0"
+  },
+  {
+   "text": "49",
+   "kind": "pct",
+   "source": "results/study_a/model_logit.json",
+   "path": "F2L>yes_rate_by_level>KE"
+  },
+  {
+   "text": "32",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "display>evaluator_b>verbatim"
+  },
+  {
+   "text": "32",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "display>evaluator_b>repeated introduction shortened"
+  },
+  {
+   "text": "192",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "display>evaluator_b>price statements as equations"
+  },
+  {
+   "text": "256",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_a>counts>all>correct"
+  },
+  {
+   "text": "256",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_b>counts>all>correct"
+  },
+  {
+   "text": "256",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_a>counts>all>valid_witness"
+  },
+  {
+   "text": "255",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_b>counts>all>valid_witness"
+  },
+  {
+   "text": "256",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_a>counts>all>all_cited_facts_exist"
+  },
+  {
+   "text": "255",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_b>counts>all>all_cited_facts_exist"
+  },
+  {
+   "text": "256",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_a>counts>all>cited_facts_sufficient"
+  },
+  {
+   "text": "254",
+   "kind": "n",
+   "source": "results/study_b/summary.json",
+   "path": "evaluators>evaluator_b>counts>all>cited_facts_sufficient"
+  },
+  {
+   "text": "0.642",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta>mean"
+  },
+  {
+   "text": "0.679",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>partial>mean"
+  },
+  {
+   "text": "0.698",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>decorrelated>mean"
+  },
+  {
+   "text": "1.006",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>probe>KE/K0>theta>mean"
+  },
+  {
+   "text": "0.513",
+   "kind": "f",
+   "source": "results/study_a/results.json",
+   "path": "XPL_TEST_F1>a_same>aligned>mean"
+  }
+ ]
+}

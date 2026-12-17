@@ -1,0 +1,3908 @@
+{
+ "families": {
+  "F1": {
+   "bases": 576,
+   "conditions": {
+    "aligned": {
+     "agreement": 100,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>aligned>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d2/cut1",
+       "value": 0.5113498263888889
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>aligned>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut1",
+       "value": 0.5109809027777777
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>aligned>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut2",
+       "value": 0.51796875
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0,
+       "low": 1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.17571723090277774,
+       "low": 0.11603244357638891,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KR>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.14542100694444443
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.5099175347222222,
+       "low": 0.4504443359375,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KW>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4797092013888889
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0317496744791668,
+       "low": 0.9787537977430556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0055121527777777
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.2478298611111111,
+       "low": 0.1610454644097222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.20475260416666666
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.6524750434027777,
+       "low": 0.49049424913194445,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5716796875
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5232861328125,
+      "low": 0.5029513888888889,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>a_same>aligned",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5129123263888888
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.9921752078641863
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.9939709923672584
+       }
+      },
+      "KE/KM": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KM>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.035976764270270425
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KM>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.03611458388253019
+       }
+      },
+      "KE/KR": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KR>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.010800572173300592
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KR>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.010547077688275902
+       }
+      },
+      "KE/KW": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KW>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.03860631072591979
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KE-KW>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.039027305401030485
+       }
+      },
+      "KN/KQ": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KN-KQ>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.11144766806651511
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KN-KQ>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.11204300482102955
+       }
+      },
+      "KQ/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KQ-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.7927892785946398
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KQ-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.7940392843857265
+       }
+      },
+      "KW/KN": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KW-KN>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.04933195047711145
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>aligned>KW-KN>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.04886139775947229
+       }
+      }
+     }
+    },
+    "balanced": {
+     "agreement": 50,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>decorrelated>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d2/cut1",
+       "value": 0.7201388888888889
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>decorrelated>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut1",
+       "value": 0.5348524305555555
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>decorrelated>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut2",
+       "value": 0.81875
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.02131293402777777,
+       "low": -0.03233723958333334,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/K0>delta_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.005512152777777778
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.028184678819444475,
+       "low": -0.08815158420138888,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KR>delta_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.05933159722222222
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": -0.01579644097222223,
+       "low": -0.1710107421875,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>probe>KE/KW>delta_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.09197048611111111
+      }
+     },
+     "effect": null,
+     "same_level": {
+      "bases": 576,
+      "high": 0.7100482855902779,
+      "low": 0.6867613389756945,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>a_same>decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.6984700520833333
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.0034021789710489726
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.0028747069735368057
+       }
+      },
+      "KE/KM": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KM>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.002304034302413345
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KM>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.009294176830153194
+       }
+      },
+      "KE/KR": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KR>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.08381250703737272
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KR>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.0824074310772915
+       }
+      },
+      "KE/KW": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KW>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.13401724308263008
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KE-KW>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.13759004125357058
+       }
+      },
+      "KN/KQ": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KN-KQ>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.6031559663792212
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KN-KQ>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.6124404595480086
+       }
+      },
+      "KQ/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KQ-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.7576841482413246
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KQ-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.7827022401849429
+       }
+      },
+      "KW/KN": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KW-KN>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.017108759808424332
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>decorrelated>KW-KN>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.03554644635690063
+       }
+      }
+     }
+    },
+    "partial": {
+     "agreement": 75,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>partial>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d2/cut1",
+       "value": 0.6957465277777778
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>partial>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut1",
+       "value": 0.5286458333333334
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>partial>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut2",
+       "value": 0.7970920138888888
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6585525173611112,
+       "low": 0.6139702690972222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6369140625
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.03807996961805559,
+       "low": -0.12152777777777778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/KR>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.07840711805555556
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.008235677083333273,
+       "low": -0.1447504340277778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/KW>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.06519097222222223
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6708995225694444,
+       "low": 0.6148866102430556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6424262152777778
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.013975694444444445,
+       "low": -0.05013129340277778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.019075520833333335
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.09474934895833333,
+       "low": -0.03823784722222222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>partial_vs_decorrelated>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.026779513888888887
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.6903106011284723,
+      "low": 0.6685218641493055,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>a_same>partial",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.6793077256944444
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.9640308184902034
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.9510529383083177
+       }
+      },
+      "KE/KM": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KM>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.037536515804998505
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KM>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.032354942818038517
+       }
+      },
+      "KE/KR": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KR>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.0952638747852
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KR>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.09440289245442855
+       }
+      },
+      "KE/KW": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KW>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.08229977794352743
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KE-KW>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.08542283928101045
+       }
+      },
+      "KN/KQ": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KN-KQ>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.3376167328710306
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KN-KQ>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.3439406667383311
+       }
+      },
+      "KQ/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KQ-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.3906393359284228
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KQ-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.4032347890492995
+       }
+      },
+      "KW/KN": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KW-KN>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.006692006623661467
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>partial>KW-KN>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.02281834472164001
+       }
+      }
+     }
+    },
+    "reversed": {
+     "agreement": 0,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>reversed>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d2/cut1",
+       "value": 0.5293619791666667
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>reversed>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut1",
+       "value": 0.49526909722222223
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>a_same>reversed>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "d3/cut2",
+       "value": 0.5621961805555555
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -1.0,
+       "low": -1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -1.0
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.11406250000000001,
+       "low": -0.17383138020833333,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/KR>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.14359809027777778
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": -0.43215006510416676,
+       "low": -0.4942930772569444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/KW>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.4619140625
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -0.9682503255208332,
+       "low": -1.0212462022569444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.9944878472222223
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.04292534722222222,
+       "low": -0.12849500868055552,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.08426649305555556
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": -0.28782443576388894,
+       "low": -0.45513075086805554,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>reversed_vs_decorrelated>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.36994357638888886
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5399088541666666,
+      "low": 0.51806640625,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>a_same>reversed",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5290473090277777
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.9922619936967163
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.9943056480998085
+       }
+      },
+      "KE/KM": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KM>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.03661537295159174
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KM>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.03669802915817976
+       }
+      },
+      "KE/KR": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KR>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.011060535722453208
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KR>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.01087372369141061
+       }
+      },
+      "KE/KW": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KW>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.03575786143722294
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KE-KW>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.03599388686764625
+       }
+      },
+      "KN/KQ": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KN-KQ>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.10992921361280346
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KN-KQ>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.11118764215249237
+       }
+      },
+      "KQ/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KQ-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.7979692836915604
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KQ-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.79871822589567
+       }
+      },
+      "KW/KN": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KW-KN>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.04860563495512919
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F1>step_shift_normalised>reversed>KW-KN>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -0.04840589318399998
+       }
+      }
+     }
+    }
+   },
+   "contrasts": [
+    "KE/K0",
+    "KE/KR",
+    "KE/KW"
+   ],
+   "layers": [
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0769563802083335,
+       "low": 0.9744949001736112,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>4>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0268880208333333
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.06714626736111111,
+       "low": -0.006447482638888888,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>4>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.03090277777777778
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 1.2238205295138889,
+       "low": 0.7725759548611111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>4>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0008246527777778
+      }
+     },
+     "layer": 4,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5012478298611112,
+       "low": 0.4985243055555555,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>4>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49991319444444443
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5013346354166666,
+       "low": 0.49927300347222225,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>4>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5003255208333334
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.1275580512152774,
+       "low": 0.9618267144097222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>8>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0419270833333334
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.07209743923611109,
+       "low": -0.009375000000000001,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>8>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0302734375
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 1.0843880208333332,
+       "low": 0.5955235460069445,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>8>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.844140625
+      }
+     },
+     "layer": 8,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.50263671875,
+       "low": 0.4985131835937499,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>8>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5005533854166667
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5020836046006946,
+       "low": 0.4992184787326388,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>8>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5006510416666666
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0533376736111109,
+       "low": 0.8649701605902778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>12>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9564887152777778
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.1362706163194444,
+       "low": 0.030965169270833332,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>12>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.08311631944444445
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.6731548394097219,
+       "low": 0.24943793402777778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>12>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.46436631944444445
+      }
+     },
+     "layer": 12,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5089195421006945,
+       "low": 0.501051974826389,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>12>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.50498046875
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5095388454861111,
+       "low": 0.5041663953993055,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>12>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5067165798611111
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0473551432291668,
+       "low": 0.9309206814236113,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>16>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9882595486111111
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.26234917534722224,
+       "low": 0.14323730468749998,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>16>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.20045572916666668
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.6937071397569444,
+       "low": 0.4054459635416666,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>16>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5512803819444444
+      }
+     },
+     "layer": 16,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5091278754340277,
+       "low": 0.4986539713541667,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>16>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5037977430555556
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.601540798611111,
+       "low": 0.5832131618923612,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>16>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5923719618055555
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0323372395833332,
+       "low": 0.9786870659722222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>20>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0055121527777777
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.24768283420138884,
+       "low": 0.16039442274305551,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>20>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.20475260416666666
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.6558273654513889,
+       "low": 0.4909711371527778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>20>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5716796875
+      }
+     },
+     "layer": 20,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5228084309895833,
+       "low": 0.5026795789930556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>20>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5129123263888888
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.7100173611111111,
+       "low": 0.6865993923611111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>20>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6984700520833333
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.040850151909722,
+       "low": 0.9693337673611112,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>24>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0041232638888888
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.1189127604166666,
+       "low": 0.02957248263888889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>24>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.07220052083333334
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.5031835937499999,
+       "low": 0.31874945746527783,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>24>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4123263888888889
+      }
+     },
+     "layer": 24,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5421660698784723,
+       "low": 0.5206578233506944,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>24>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5319227430555555
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.6982099066840278,
+       "low": 0.6741194661458333,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>24>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6865776909722222
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0462928602430555,
+       "low": 0.9846115451388889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>28>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0153211805555555
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.10625434027777776,
+       "low": 0.00021647135416666372,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>28>theta>KE/KR",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.04976128472222222
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.5427186414930555,
+       "low": 0.2899636501736111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>28>theta>KE/KW",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.41453993055555555
+      }
+     },
+     "layer": 28,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5395073784722223,
+       "low": 0.5183251953125001,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>28>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5294596354166666
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.6790041775173612,
+       "low": 0.6573345269097222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>layer_profile>28>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6682508680555556
+      }
+     }
+    }
+   ],
+   "prompts": 16128,
+   "references": {
+    "model_logit": {
+     "bases": 576,
+     "high": 0.5974392361111112,
+     "low": 0.5687934027777778,
+     "panels": 1,
+     "path": "test>XPL_TEST_F1>behaviour>a_same",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5828993055555556
+    },
+    "random_labels": {
+     "bases": 576,
+     "high": 0.5165161132812499,
+     "low": 0.49101562499999996,
+     "panels": 20,
+     "path": "test>XPL_TEST_F1>a_same>flipped",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5033311631944445
+    }
+   },
+   "solvers": {
+    "CT_TOKENS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>CT_TOKENS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "FS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>FS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "OR2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>OR2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.75
+    },
+    "PD": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>PD",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.875
+    },
+    "RK": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>RK",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "TS2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>TS2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "TS3": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F1>unfitted_text_a_same>TS3",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    }
+   },
+   "text_controls": {
+    "C35": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.3002658420138888,
+       "low": 0.8136713324652778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>C35>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0560980902777777
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.04787272135416667,
+       "low": -0.13721896701388886,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>C35>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.09292534722222222
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.9985899522569445,
+       "low": 0.9340700954861111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>C35>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9664496527777777
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5005967881944444,
+      "low": 0.4995225694444445,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>C35>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5000542534722222
+     }
+    },
+    "ND": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.0,
+       "low": 0.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>ND>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.0,
+       "low": 0.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>ND>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.0,
+       "low": 0.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>ND>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 1.0,
+      "low": 1.0,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>ND>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 1.0
+     }
+    },
+    "NP": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0022569444444445,
+       "low": 0.9976562499999999,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>NP>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 1.0022569444444445,
+       "low": 0.9976562499999999,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>NP>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 1.0022786458333333,
+       "low": 0.9976128472222222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>NP>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.8784288194444445,
+      "low": 0.8655707465277778,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>NP>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.871875
+     }
+    },
+    "QN": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.034407823350694436,
+       "low": 0.015407986111111112,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>QN>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.025
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.002137858072916663,
+       "low": -0.004741753472222222,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>QN>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.001193576388888889
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.0039499240451388844,
+       "low": -0.003212076822916667,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>QN>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.000390625
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.8725802951388889,
+      "low": 0.8660915798611112,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>QN>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.869580078125
+     }
+    },
+    "W12": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.3194476996527778,
+       "low": 0.558273654513889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W12>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9314236111111112
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": 0.0,
+       "low": 0.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W12>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 1.0296875,
+       "low": 0.9054654947916666,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W12>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9666666666666667
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>W12>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "W35N": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.7984814453125002,
+       "low": 0.7428819444444444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W35N>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.7708767361111111
+      },
+      "KE/KR": {
+       "bases": 576,
+       "high": -0.20752983940972222,
+       "low": -0.2841145833333333,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W35N>cue>KE/KR>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.24615885416666666
+      },
+      "KE/KW": {
+       "bases": 576,
+       "high": 0.35863769531249995,
+       "low": 0.31469129774305554,
+       "panels": 20,
+       "path": "test>XPL_TEST_F1>text_controls>W35N>cue>KE/KW>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.33643663194444445
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5302628580729166,
+      "low": 0.5127821180555556,
+      "panels": 20,
+      "path": "test>XPL_TEST_F1>text_controls>W35N>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5214952256944444
+     }
+    }
+   }
+  },
+  "F2": {
+   "bases": 576,
+   "conditions": {
+    "aligned": {
+     "agreement": 100,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>aligned>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m1",
+       "value": 0.50927734375
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>aligned>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m2",
+       "value": 0.5123046875
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>aligned>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m1",
+       "value": 0.5131510416666667
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0,
+       "low": 1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>probe>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.1468332248263886,
+       "low": 0.803732638888889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>probe>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9748697916666667
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5223849826388888,
+      "low": 0.5006618923611111,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>a_same>aligned",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5115776909722223
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>aligned>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.9638080090707777
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>aligned>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.9637180631087041
+       }
+      }
+     }
+    },
+    "balanced": {
+     "agreement": 50,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>decorrelated>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m1",
+       "value": 0.5123697916666666
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>decorrelated>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m2",
+       "value": 0.5094075520833333
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>decorrelated>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m1",
+       "value": 0.5068033854166667
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.19995062934027757,
+       "low": -0.1463845486111111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>probe>KE/K0>delta_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.025130208333333334
+      }
+     },
+     "effect": null,
+     "same_level": {
+      "bases": 576,
+      "high": 0.5176109483506944,
+      "low": 0.5016059027777778,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>a_same>decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5095269097222223
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>decorrelated>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.05190373212222547
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>decorrelated>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.05341799441148459
+       }
+      }
+     }
+    },
+    "partial": {
+     "agreement": 75,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>partial>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m1",
+       "value": 0.5091796875
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>partial>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m2",
+       "value": 0.5053059895833333
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>partial>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m1",
+       "value": 0.5059244791666667
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.7962749565972221,
+       "low": 0.6404025607638889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>partial_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.7236979166666667
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.8304725477430556,
+       "low": 0.5617800564236111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>partial_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6985677083333334
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5143446180555556,
+      "low": 0.49940294053819445,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>a_same>partial",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5068033854166667
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>partial>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.0768502289451325
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>partial>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.0778731426579666
+       }
+      }
+     }
+    },
+    "reversed": {
+     "agreement": 0,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>reversed>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m1",
+       "value": 0.49847005208333334
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>reversed>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s1/m2",
+       "value": 0.4886393229166667
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>a_same>reversed>by_stratum>2",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m1",
+       "value": 0.48994140625
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -1.0,
+       "low": -1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>reversed_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -1.0
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -0.8531667751736112,
+       "low": -1.196267361111111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>reversed_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -1.0251302083333333
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5035701497395834,
+      "low": 0.48111952039930556,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>a_same>reversed",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.4923502604166667
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>reversed>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.9642001227212778
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2>step_shift_normalised>reversed>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.9640727619497451
+       }
+      }
+     }
+    }
+   },
+   "contrasts": [
+    "KE/K0"
+   ],
+   "layers": [
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2910666232638888,
+       "low": 0.6718728298611111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>4>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9832682291666667
+      }
+     },
+     "layer": 4,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5016929796006944,
+       "low": 0.4993161349826388,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>4>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.50048828125
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5006838650173612,
+       "low": 0.4988170030381944,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>4>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49977213541666665
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2786485460069443,
+       "low": 0.7115250651041666,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>8>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9915147569444445
+      }
+     },
+     "layer": 8,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5027780490451389,
+       "low": 0.4999129231770832,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>8>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5012478298611112
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5009114583333333,
+       "low": 0.49869764539930556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>8>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49982638888888886
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.8635639105902777,
+       "low": 0.3036778428819445,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>12>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5743489583333333
+      }
+     },
+     "layer": 12,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5013780381944444,
+       "low": 0.4939558919270832,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>12>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4976779513888889
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5022135416666667,
+       "low": 0.4983832465277778,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>12>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5002604166666667
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2999229600694444,
+       "low": 0.853662109375,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>16>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0815538194444445
+      }
+     },
+     "layer": 16,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5028211805555556,
+       "low": 0.4931854926215277,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>16>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49813368055555557
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5106239149305555,
+       "low": 0.49954427083333325,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>16>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5054361979166667
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.1463845486111108,
+       "low": 0.8000493706597223,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>20>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9748697916666667
+      }
+     },
+     "layer": 20,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5223003472222223,
+       "low": 0.5002601453993055,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>20>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5115776909722223
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5180238172743055,
+       "low": 0.5017784288194445,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>20>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5095269097222223
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0694135199652777,
+       "low": 0.702551540798611,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>24>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.8889756944444445
+      }
+     },
+     "layer": 24,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5212459309895834,
+       "low": 0.49933756510416666,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>24>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5098524305555555
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5161897786458334,
+       "low": 0.49984700520833336,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>24>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5079535590277777
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.8110297309027775,
+       "low": 0.5531461588541665,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>28>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.6766927083333333
+      }
+     },
+     "layer": 28,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5219620768229166,
+       "low": 0.5012136501736111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>28>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5113064236111111
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5134125434027778,
+       "low": 0.49889241536458334,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>layer_profile>28>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5061740451388889
+      }
+     }
+    }
+   ],
+   "prompts": 4608,
+   "references": {
+    "f2_trained": {
+     "bases": 576,
+     "high": 0.5075954861111112,
+     "low": 0.4813368055555556,
+     "panels": 1,
+     "path": "test>XPL_TEST_F2>a_same>ref_f2",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.4943576388888889
+    },
+    "model_logit": {
+     "bases": 576,
+     "high": 0.5286458333333334,
+     "low": 0.5017361111111112,
+     "panels": 1,
+     "path": "test>XPL_TEST_F2>behaviour>a_same",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5154079861111112
+    },
+    "random_labels": {
+     "bases": 576,
+     "high": 0.5055447048611111,
+     "low": 0.49583333333333335,
+     "panels": 20,
+     "path": "test>XPL_TEST_F2>a_same>flipped",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5006401909722222
+    }
+   },
+   "solvers": {
+    "CT_TOKENS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>CT_TOKENS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "FS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>FS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "OR2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>OR2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "PD": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>PD",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "RK": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>RK",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "TS2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>TS2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "TS3": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2>unfitted_text_a_same>TS3",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    }
+   },
+   "text_controls": {
+    "C35": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.3262619357638887,
+       "low": 0.7722222222222223,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>C35>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0487413194444444
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>C35>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "ND": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.0011501736111111114,
+       "low": -0.0004557291666666667,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>ND>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.0003255208333333333
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.6832899305555555,
+      "low": 0.6610674370659722,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>ND>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.67216796875
+     }
+    },
+    "NP": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0,
+       "low": 0.7833333333333333,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>NP>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.9166666666666666
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>NP>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "QN": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.045052354600694434,
+       "low": 0.007519531250000003,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>QN>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.026128472222222223
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5034018283420139,
+      "low": 0.4884602864583334,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>QN>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.49662543402777776
+     }
+    },
+    "W12": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.266323784722222,
+       "low": 0.47187065972222214,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>W12>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.8659722222222223
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>W12>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "W35N": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6238937717013888,
+       "low": 0.5636062282986112,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2>text_controls>W35N>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5934895833333333
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5066189236111112,
+      "low": 0.4930338541666667,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2>text_controls>W35N>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.49973958333333335
+     }
+    }
+   }
+  },
+  "F2L": {
+   "bases": 576,
+   "conditions": {
+    "aligned": {
+     "agreement": 100,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>aligned>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m3",
+       "value": 0.5057291666666667
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>aligned>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s3/m2",
+       "value": 0.5002604166666667
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0,
+       "low": 1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>probe>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6969205729166665,
+       "low": 0.3684657118055556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>probe>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5254123263888889
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.51291259765625,
+      "low": 0.49289252387152777,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>a_same>aligned",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5029947916666667
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>aligned>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.8076289532305316
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>aligned>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.8076731228833167
+       }
+      }
+     }
+    },
+    "balanced": {
+     "agreement": 50,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>decorrelated>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m3",
+       "value": 0.49481336805555554
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>decorrelated>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s3/m2",
+       "value": 0.5066623263888889
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6302967664930554,
+       "low": 0.3074831814236111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>probe>KE/K0>delta_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4745876736111111
+      }
+     },
+     "effect": null,
+     "same_level": {
+      "bases": 576,
+      "high": 0.5075957573784723,
+      "low": 0.49369574652777776,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>a_same>decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5007378472222223
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>decorrelated>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.6857359366100497
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>decorrelated>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 0.6833452653799047
+       }
+      }
+     }
+    },
+    "partial": {
+     "agreement": 75,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>partial>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m3",
+       "value": 0.496875
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>partial>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s3/m2",
+       "value": 0.5050347222222222
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.8841362847222222,
+       "low": 0.7324614800347221,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>partial_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.8116536458333333
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.5151491970486112,
+       "low": 0.16683810763888887,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>partial_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.33706597222222223
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5074001736111111,
+      "low": 0.4944661458333333,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>a_same>partial",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5009548611111111
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>partial>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.3986282755585446
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>partial>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": 1.3974258326895308
+       }
+      }
+     }
+    },
+    "reversed": {
+     "agreement": 0,
+     "by_stratum": [
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>reversed>by_stratum>0",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s2/m3",
+       "value": 0.4959635416666667
+      },
+      {
+       "bases": 576,
+       "high": null,
+       "low": null,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>a_same>reversed>by_stratum>1",
+       "resamples": null,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "stratum": "s3/m2",
+       "value": 0.4998697916666667
+      }
+     ],
+     "contrast": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -1.0,
+       "low": -1.0,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>reversed_vs_decorrelated>KE/K0>delta_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -1.0
+      }
+     },
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": -1.3030794270833335,
+       "low": -1.6315342881944443,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>reversed_vs_decorrelated>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -1.4745876736111112
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.50822509765625,
+      "low": 0.4878035481770834,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>a_same>reversed",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.4979166666666667
+     },
+     "shift": {
+      "KE/K0": {
+       "determinate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>reversed>KE-K0>determinate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.8150450652756678
+       },
+       "indeterminate": {
+        "bases": 576,
+        "high": null,
+        "low": null,
+        "panels": 20,
+        "path": "test>XPL_TEST_F2L>step_shift_normalised>reversed>KE-K0>indeterminate",
+        "resamples": null,
+        "source": "results/study_a/results.json",
+        "status": "planned, exploratory",
+        "value": -1.8151196182498754
+       }
+      }
+     }
+    }
+   },
+   "contrasts": [
+    "KE/K0"
+   ],
+   "layers": [
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.3970041232638886,
+       "low": 0.8492296006944444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>4>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.1238715277777778
+      }
+     },
+     "layer": 4,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5009876844618056,
+       "low": 0.4976885308159723,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>4>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49931640625
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5011284722222222,
+       "low": 0.49919704861111114,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>4>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5001627604166666
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2186029730902777,
+       "low": 0.5401128472222223,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>8>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.8653862847222222
+      }
+     },
+     "layer": 8,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5016387261284723,
+       "low": 0.4982530381944444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>8>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4998914930555556
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.50185546875,
+       "low": 0.4993055555555556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>8>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5005533854166667
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0863302951388887,
+       "low": 0.35105360243055556,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>12>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.7078776041666667
+      }
+     },
+     "layer": 12,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5025065104166667,
+       "low": 0.49554009331597215,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>12>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49905598958333336
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5024305555555555,
+       "low": 0.49874104817708326,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>12>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5005099826388889
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2741937934027776,
+       "low": 0.61203125,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>16>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.947265625
+      }
+     },
+     "layer": 16,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5068904622395833,
+       "low": 0.4971893988715277,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>16>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5020616319444444
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5051763237847223,
+       "low": 0.4951817491319444,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>16>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5002387152777777
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.6925168185763889,
+       "low": 0.36970323350694445,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>20>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5254123263888889
+      }
+     },
+     "layer": 20,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5127720811631945,
+       "low": 0.4924476453993055,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>20>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5029947916666667
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5075303819444444,
+       "low": 0.49339192708333335,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>20>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5007378472222223
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2927821180555554,
+       "low": 0.8190641276041667,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>24>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0646484375
+      }
+     },
+     "layer": 24,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5085083007812501,
+       "low": 0.48782552083333325,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>24>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4984375
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5059790039062501,
+       "low": 0.49169840494791667,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>24>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49874131944444444
+      }
+     }
+    },
+    {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.183371310763889,
+       "low": 0.8739133029513888,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>28>theta>KE/K0",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0381076388888888
+      }
+     },
+     "layer": 28,
+     "same_level": {
+      "aligned": {
+       "bases": 576,
+       "high": 0.5111466471354167,
+       "low": 0.4912868923611111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>28>a_same_aligned",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.5012478298611112
+      },
+      "balanced": {
+       "bases": 576,
+       "high": 0.5062076822916667,
+       "low": 0.4925328233506944,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>layer_profile>28>a_same_decorrelated",
+       "resamples": 2000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.49947916666666664
+      }
+     }
+    }
+   ],
+   "prompts": 4608,
+   "references": {
+    "f2_trained": {
+     "bases": 576,
+     "high": 0.5119357638888888,
+     "low": 0.4874131944444444,
+     "panels": 1,
+     "path": "test>XPL_TEST_F2L>a_same>ref_f2",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.4995659722222222
+    },
+    "model_logit": {
+     "bases": 576,
+     "high": 0.5145399305555556,
+     "low": 0.4898003472222222,
+     "panels": 1,
+     "path": "test>XPL_TEST_F2L>behaviour>a_same",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5021701388888888
+    },
+    "random_labels": {
+     "bases": 576,
+     "high": 0.5060221354166666,
+     "low": 0.4981987847222222,
+     "panels": 20,
+     "path": "test>XPL_TEST_F2L>a_same>flipped",
+     "resamples": 10000,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5020941840277777
+    }
+   },
+   "solvers": {
+    "CT_TOKENS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>CT_TOKENS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "FS": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>FS",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "OR2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>OR2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "PD": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>PD",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "RK": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>RK",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    },
+    "TS2": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>TS2",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 0.5
+    },
+    "TS3": {
+     "bases": 576,
+     "high": null,
+     "low": null,
+     "panels": 0,
+     "path": "test>XPL_TEST_F2L>unfitted_text_a_same>TS3",
+     "resamples": null,
+     "source": "results/study_a/results.json",
+     "status": "planned, exploratory",
+     "value": 1.0
+    }
+   },
+   "text_controls": {
+    "C35": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.3158572048611108,
+       "low": 0.7514572482638889,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>C35>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 1.0336371527777777
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>C35>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "ND": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.0011718750000000002,
+       "low": -0.0008680555555555555,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>ND>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.00017361111111111112
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>ND>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "NP": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.0,
+       "low": 0.8499999999999999,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>NP>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.95
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>NP>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "QN": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.016721191406249995,
+       "low": -0.01914089626736111,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>QN>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": -0.001877170138888889
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5027073838975695,
+      "low": 0.4898491753472222,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>QN>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.49684244791666665
+     }
+    },
+    "W12": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 1.2533029513888887,
+       "low": 0.45450954861111104,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>W12>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.8520833333333333
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5,
+      "low": 0.5,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>W12>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.5
+     }
+    },
+    "W35N": {
+     "effect": {
+      "KE/K0": {
+       "bases": 576,
+       "high": 0.5320095486111112,
+       "low": 0.4663189019097223,
+       "panels": 20,
+       "path": "test>XPL_TEST_F2L>text_controls>W35N>cue>KE/K0>theta",
+       "resamples": 10000,
+       "source": "results/study_a/results.json",
+       "status": "planned, exploratory",
+       "value": 0.4986111111111111
+      }
+     },
+     "same_level": {
+      "bases": 576,
+      "high": 0.5048936631944445,
+      "low": 0.49263237847222224,
+      "panels": 20,
+      "path": "test>XPL_TEST_F2L>text_controls>W35N>a_same_decorrelated",
+      "resamples": 10000,
+      "source": "results/study_a/results.json",
+      "status": "planned, exploratory",
+      "value": 0.49874131944444444
+     }
+    }
+   }
+  }
+ },
+ "schema": "explorer-study-a/1",
+ "selection": {
+  "C": 1.0,
+  "grid_points": 28,
+  "layer": 20,
+  "path": "selection",
+  "source": "results/study_a/results.json"
+ },
+ "separation": {
+  "aligned": {
+   "bases": 576,
+   "high": null,
+   "low": null,
+   "panels": 20,
+   "path": "arms>aligned>mean_absolute_distance",
+   "resamples": null,
+   "source": "results/study_a/separation.json",
+   "status": "post hoc",
+   "value": 0.04789590728299974
+  },
+  "balanced": {
+   "bases": 576,
+   "high": null,
+   "low": null,
+   "panels": 20,
+   "path": "arms>decorrelated>mean_absolute_distance",
+   "resamples": null,
+   "source": "results/study_a/separation.json",
+   "status": "post hoc",
+   "value": 0.8868874142449547
+  },
+  "partial": {
+   "bases": 576,
+   "high": null,
+   "low": null,
+   "panels": 20,
+   "path": "arms>partial>mean_absolute_distance",
+   "resamples": null,
+   "source": "results/study_a/separation.json",
+   "status": "post hoc",
+   "value": 0.7526072378244535
+  }
+ },
+ "status": "EXPLORATORY"
+}

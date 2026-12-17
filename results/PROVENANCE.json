@@ -1,0 +1,52 @@
+{
+ "source": {
+  "repository": "private development repository of the project",
+  "commit": "ecbc0bf2ce82977d1de8ac0f970626da1d4d3589",
+  "tree": "4ee1042c632159a03cd8426ece44b870fb8b14b0"
+ },
+ "protocols_sha256": {
+  "Study A, fixed before the full run": "4a5092e39568db2a2654d0667d14ae187c2194c176adcae067361731f237d592",
+  "Study B, fixed before any judgment": "5c37b25244b5dd8dbefd528d3f15a0a1206c1fb4a8b735ecce4eabc8bdbdb04b"
+ },
+ "study_a_evidence_sha256": {
+  "full_extract_test.json": "a95b198921ead529773304c502e5ca507ba6446eb3dd7d88ebdeb9923636d813",
+  "full_extract_train.json": "ed33a07ecf0d5370a63b3123a8a71bc5b4a54228a69640443dba37c54646963e",
+  "full_inputs.json": "fad843f5e1612acef2af5826c597245b9894bd4a817e47662e779afcf38483f2",
+  "full_readouts.json": "1557bb8f0dcd1156a9fb61b53a0d93881b09e5570b21dc49f88e3e0b07266446",
+  "full_results.json": "0d04cf20244023fbb901530358a9dac68b41fa83d244917c2c97bedbce17d28e"
+ },
+ "readouts_sha256": "8b722d40f79e84a6443ef4b2fffcee7a736f552a315a5a0cf1524cd025f3e587",
+ "study_b_package_sha256": "cb9e36398271cbb30d3c3db44f9d14ddb79777ec86203448c022a105852908f4",
+ "study_b_response_files_sha256": {
+  "evaluator_a": {
+   "batch_01.jsonl": "04534d84ec822226f29b54d417c3369344d92904d35d2e6bffc017471031f082",
+   "batch_02.jsonl": "ae399bfe35f287e3eccdc31eb27898fcca0a6816a31fe8d45a1add4a56296cfa",
+   "batch_03.jsonl": "3713daf9506e2548dc584a539c62875f564588113002b5c794c228238a19b35b",
+   "batch_04.jsonl": "462da0605f7819523b1b33880f4288b82e674d589976d48e6330aa55b0c64983",
+   "batch_05.jsonl": "fc27c160e10b74544bb782e7424f758a48f657feacf1675b74792e2f2ab93c0e",
+   "batch_06.jsonl": "2a82fe8c590f7f454c275531d6837c99f7139531c5f427a326fd70c865de1c8b",
+   "batch_07.jsonl": "ec18f4ab2139d3bf76b9408662556e2087828ed32c3f787d351066f72894694f",
+   "batch_08.jsonl": "e87444b9e498c298cbb8a27af5d75c45577e88618d9cde94515550953f804c03"
+  },
+  "evaluator_b": {
+   "batch_01.jsonl": "6d3c6b83d230a301d0f8797c6194e1bfcae46ba70ea876d38068b06346e3f353",
+   "batch_02.jsonl": "39ce17644729da82fd92ee5d59bd136d8e45c925d97b166c2b5909018cbe5caf",
+   "batch_03.jsonl": "6e8d6e3b4fe778213af77778ede50cb1103cabf5db75bd5c4225c5e3f7be439a",
+   "batch_04.jsonl": "57ded541c387e3e9a9578d0b03638677114a8b997dd7c41626fa863f18a53682",
+   "batch_05.jsonl": "89f9d3512181e5698b8490e3e0bda5a4feac0098084e80c4771e0955ba6e67f2",
+   "batch_06.jsonl": "1db7fe707373b6b43d271d411c3260df49398355fe44a4a175ebe78a63aa29e1",
+   "batch_07.jsonl": "257199bdd09b976c3bfa8d3ab422cf0367056b4ba0449b822b457978d2691028",
+   "batch_08.jsonl": "5411b23efea1ad7551f95604d0c3ebc9a8156542b49cd522092c2e775333a21e"
+  }
+ },
+ "recorded_at_the_time": [
+  "digests of every prompt file",
+  "digest of the fitted probes, before test activations existed",
+  "digests of the model files",
+  "digests of the evaluators' response files, before scoring"
+ ],
+ "not_recorded_at_the_time": [
+  "a content digest for each activation shard"
+ ],
+ "derivation": "results/study_a holds exact copies, except extraction.json, which omits machine-load measurements. results/study_b holds the same records under the names Evaluator A and Evaluator B, without the evaluators' free-text reasons."
+}

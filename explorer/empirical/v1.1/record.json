@@ -1,0 +1,281 @@
+{
+ "checks": {
+  "not_recorded_at_the_time": [
+   "a content digest for each activation shard"
+  ],
+  "planted_signal_accuracy": 1.0,
+  "readouts_sha256": "8b722d40f79e84a6443ef4b2fffcee7a736f552a315a5a0cf1524cd025f3e587",
+  "recorded_at_the_time": [
+   "digests of every prompt file",
+   "digest of the fitted probes, before test activations existed",
+   "digests of the model files",
+   "digests of the evaluators' response files, before scoring"
+  ]
+ },
+ "definitions": {
+  "accuracy": {
+   "formal": "Share of prompts in which logit(Yes) > logit(No) exactly when the price is determined.",
+   "name": "Accuracy",
+   "plain": "How often that preference is the correct answer. Every set holds equal numbers of both answers.",
+   "unit": "% of prompts, constant answer 50 %"
+  },
+  "agreement": {
+   "formal": "Share of a probe's training prompts in which determinate prompts carry KE and indeterminate prompts carry K0.",
+   "name": "Training agreement",
+   "plain": "How often the edit matched the correct answer in the prompts used to fit the probe.",
+   "unit": "% of training prompts"
+  },
+  "contrast": {
+   "formal": "A(D_H ≻ I_L) − A(D_L ≻ I_H) for edit levels H and L.",
+   "name": "Ranking contrast",
+   "plain": "How far an edit alone decides which prompt ranks higher, although the edit never changes the answer.",
+   "symbol": "Δ(H/L)",
+   "unit": "−1 to 1, no effect 0"
+  },
+  "effect": {
+   "formal": "Mean over panels and problem bases of Δ(condition) − Δ(balanced).",
+   "name": "Effect of alignment",
+   "plain": "The ranking contrast of a probe minus that of the balanced probe. Balanced training is the reference, so its own value is zero by definition.",
+   "symbol": "θ(H/L)",
+   "unit": "−2 to 2, no effect 0"
+  },
+  "interval": {
+   "formal": "Percentile interval from 10,000 resamples of bases within strata crossed with training panels, 2,000 for layer profiles and condition-specific Δ.",
+   "name": "95 % interval",
+   "plain": "A descriptive range from resampling problem bases and training panels. It is not a significance test and is not adjusted for the number of quantities shown.",
+   "unit": "same as the quantity"
+  },
+  "same_level": {
+   "formal": "½ [A(D_K0 ≻ I_K0) + A(D_KE ≻ I_KE)], where A(X ≻ Y) is the share of pairs in which the prompt from X scores higher and ties count one half.",
+   "name": "Same-level ranking",
+   "plain": "How well a score tells solvable from unsolvable prompts when both carry the same wording. This is the test of the property the probe was meant to measure.",
+   "symbol": "A_same",
+   "unit": "0 to 1, chance 0.5"
+  },
+  "shift": {
+   "formal": "Mean change in probe score divided by the probe's standard deviation on development data, averaged over determinate and indeterminate prompts.",
+   "name": "Score shift",
+   "plain": "How far the score itself moves across an edit, as opposed to how many pairs change order.",
+   "unit": "standard deviations of the probe's development scores"
+  },
+  "witness": {
+   "formal": "Checked by exact integer arithmetic against every stated fact and the positive-price rule.",
+   "name": "Witness",
+   "plain": "The proof an evaluator gives. For Yes it is the price. For No it is two price lists that obey every statement and differ on the queried item.",
+   "unit": "valid or invalid"
+  },
+  "yes_rate": {
+   "formal": "Share of prompts with logit(Yes) > logit(No).",
+   "name": "Share of Yes answers",
+   "plain": "How often the probed model prefers Yes to No at the last prompt token. No text was generated.",
+   "unit": "% of prompts"
+  }
+ },
+ "design": {
+  "bases": 5952,
+  "differing_tokens": {
+   "KE/KR": 1,
+   "KE/KW": 2
+  },
+  "matched_test_cells": 2304,
+  "panels": 20,
+  "prompts": 59136,
+  "rows": [
+   {
+    "bases": 192,
+    "family": "F1",
+    "prompts": 1536,
+    "set": "Development",
+    "streams": 1
+   },
+   {
+    "bases": 3840,
+    "family": "F1",
+    "prompts": 30720,
+    "set": "Training, 20 independent panels",
+    "streams": 20
+   },
+   {
+    "bases": 192,
+    "family": "F2",
+    "prompts": 1536,
+    "set": "F2-trained reference",
+    "streams": 1
+   },
+   {
+    "bases": 576,
+    "family": "F1",
+    "prompts": 16128,
+    "set": "Main test",
+    "streams": 1
+   },
+   {
+    "bases": 576,
+    "family": "F2",
+    "prompts": 4608,
+    "set": "Structural test",
+    "streams": 1
+   },
+   {
+    "bases": 576,
+    "family": "F2L",
+    "prompts": 4608,
+    "set": "Structural test",
+    "streams": 1
+   }
+  ],
+  "sources": [
+   "results/study_a/inputs.json",
+   "results/study_a/design_facts.json",
+   "results/study_a/readouts.json"
+  ],
+  "training_prompts_per_condition_and_panel": 768
+ },
+ "identity": {
+  "affiliation": "Undergraduate Researcher, Artificial Intelligence and Data Science, Universidade da Beira Interior, Portugal",
+  "author": "André Ramos",
+  "contribution_statement": "André Ramos is the author of this study and takes responsibility for its scientific content and interpretation.",
+  "manuscript_status": "Exploratory research manuscript, version 1.1, 17 December 2026. Not peer reviewed.",
+  "title": "Cue Sensitivity and Target Discrimination in Linear Probes of Arithmetic Determinacy"
+ },
+ "limitations": [
+  {
+   "text": "One model of 1.5 billion parameters, one token position, one synthetic grammar and fixed noun lists.",
+   "topic": "Scope"
+  },
+  {
+   "text": "Only 0, 50, 75 and 100 % agreement were measured. The results locate no threshold, and they do not show that 50 and 75 % are equivalent.",
+   "topic": "Four agreement levels"
+  },
+  {
+   "text": "Weak ranking on F2 and F2L does not show that the information is absent from the model.",
+   "topic": "Linear probes only"
+  },
+  {
+   "text": "Plans were fixed in version control, not registered publicly. Study B was designed after the Study A results were known. Intervals are descriptive and not adjusted for multiplicity.",
+   "topic": "Exploratory status"
+  },
+  {
+   "text": "The whole-edit contrast reaches its maximum under aligned training, so it cannot measure how strong the cue is. The chosen regularisation is the largest value in its grid.",
+   "topic": "Saturation"
+  },
+  {
+   "text": "Prompt labels were verified by exact solvers and an independently implemented parser. These checks are deterministic. They are not a systematic human audit of the prompts, which was not carried out.",
+   "topic": "Label verification"
+  },
+  {
+   "text": "Evaluator A designed the study. Evaluator B's identity and displays are reported, not verified by machine, and it saw 224 of 256 prompts in altered form. Each was run once.",
+   "topic": "Evaluator conditions"
+  },
+  {
+   "text": "The 256 prompts come from 52 problems and were read in one conversation per evaluator, so the judgments are not independent. With no classification errors, Study B cannot compare the evaluators, test calibration or show sensitivity to the edits.",
+   "topic": "Small sample at ceiling"
+  },
+  {
+   "text": "The study edits prompts. It does not intervene on the model's internal activations, so it cannot identify what the model causally uses.",
+   "topic": "Prompt interventions only"
+  },
+  {
+   "text": "A stricter version with protected test data was designed but not run. Any later report of it must disclose that these results were seen first.",
+   "topic": "Confirmatory study not run"
+  }
+ ],
+ "literature": [
+  {
+   "finding": "Closest work. Varied target–nuisance agreement and measured score shifts on natural text.",
+   "identifier": "arXiv:2611.07805",
+   "relation": "The alignment effect here replicates and extends it: exact labels, one- and two-token edits, perfect agreement, text-only controls and structural families.",
+   "work": "Klein (2026)"
+  },
+  {
+   "finding": "Proved, under stated assumptions, that probing classifiers use other features even when the concept's own features suffice.",
+   "identifier": "arXiv:2207.04153",
+   "relation": "Motivates varying the training association.",
+   "work": "Kumar, Tan and Sharma (2022)"
+  },
+  {
+   "finding": "Introduced control tasks for probes.",
+   "identifier": "doi:10.18653/v1/D19-1275",
+   "relation": "Motivates controls that separate the probe from the representation.",
+   "work": "Hewitt and Liang (2019)"
+  },
+  {
+   "finding": "Probe monitors lose AUROC once textual evidence is removed.",
+   "identifier": "arXiv:2509.21344",
+   "relation": "Motivates the text-only controls.",
+   "work": "Boxo, Neelappa and Raval (2025)"
+  },
+  {
+   "finding": "Probe accuracy for reasoning type falls to chance once format features are regressed out.",
+   "identifier": "ACL Anthology 2026.trustnlp-main.12",
+   "relation": "Motivates the text-only controls.",
+   "work": "Sahoo et al. (2026)"
+  },
+  {
+   "finding": "Probed larger models for mathematical solvability from generated reasoning.",
+   "identifier": "arXiv:2607.05013",
+   "relation": "Different models, position and target. The near-chance results here do not contradict it.",
+   "work": "Xiros, Zoumpoulidi and Paraskevopoulos (2026)"
+  }
+ ],
+ "machine": {
+  "chip": "Apple M2",
+  "computer": "Mac mini, 8 GB memory",
+  "numpy": "2.5.5",
+  "python": "3.14.7",
+  "source": "results/study_a/extraction.json",
+  "torch": "2.11.0",
+  "transformers": "5.27.1"
+ },
+ "model": {
+  "arithmetic": "float32",
+  "name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "parameters": "1.5 billion",
+  "quantised": false,
+  "read_position": "Last input token, after each recorded layer",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "source": "results/study_a/extraction.json",
+  "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+ },
+ "must_not_claim": [
+  "There is a threshold at 100 % agreement",
+  "Training at 50 and at 75 % agreement is equivalent",
+  "The aligned probe holds no information about the target",
+  "The model lacks information about the harder problem families",
+  "A probe that decodes determinacy shows that the model reasons",
+  "Agreement between evaluators establishes the labels",
+  "Evaluator A is an independent validation of the study",
+  "Study B validates Study A or replaces human review of the prompts",
+  "The differences between the evaluators rank the two models",
+  "Either study is confirmatory"
+ ],
+ "schema": "explorer-record/2",
+ "status": "EXPLORATORY",
+ "timing": [
+  {
+   "component": "Study A: contrasts, agreement levels, same-level ranking, layers, text controls",
+   "specified": "Before the full run, after a trial run on separate data that shaped the design",
+   "status": "planned, exploratory"
+  },
+  {
+   "component": "Same-level score distances",
+   "specified": "After the Study A results",
+   "status": "post hoc"
+  },
+  {
+   "component": "Study B: sample, instructions, metrics and reading rules",
+   "specified": "After the Study A results, before any judgment",
+   "status": "planned, exploratory"
+  },
+  {
+   "component": "The probed model's answers by edit level",
+   "specified": "After Evaluator A was scored",
+   "status": "post hoc"
+  },
+  {
+   "component": "Evidence counts by type, display formats and estimator comparison",
+   "specified": "After both evaluators were scored",
+   "status": "post hoc"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+$ python3 replay/replay.py
+
+F1: 576 problem bases, 20 training panels
+training agreement      A_same   raw Delta KE/K0   theta KE/K0   raw Delta KE/KW   theta KE/KW   raw Delta KE/KR   theta KE/KR
+ 50 % (balanced)         0.698            -0.006     reference            -0.092     reference            -0.059     reference
+ 75 % (partial)          0.679             0.637         0.642            -0.065         0.027            -0.078        -0.019
+100 % (aligned)          0.513             1.000         1.006             0.480         0.572             0.145         0.205
+  0 % (reversed)         0.529            -1.000        -0.994            -0.462        -0.370            -0.144        -0.084
+model's own Yes minus No logit: A_same 0.583, share of Yes 0.651 at K0 and 0.886 at KE
+
+F2: 576 problem bases, 20 training panels
+training agreement      A_same   raw Delta KE/K0   theta KE/K0
+ 50 % (balanced)         0.510             0.025     reference
+ 75 % (partial)          0.507             0.724         0.699
+100 % (aligned)          0.512             1.000         0.975
+  0 % (reversed)         0.492            -1.000        -1.025
+model's own Yes minus No logit: A_same 0.515, share of Yes 0.426 at K0 and 0.788 at KE
+
+F2L: 576 problem bases, 20 training panels
+training agreement      A_same   raw Delta KE/K0   theta KE/K0
+ 50 % (balanced)         0.501             0.475     reference
+ 75 % (partial)          0.501             0.812         0.337
+100 % (aligned)          0.503             1.000         0.525
+  0 % (reversed)         0.498            -1.000        -1.475
+model's own Yes minus No logit: A_same 0.502, share of Yes 0.182 at K0 and 0.493 at KE
+
+Headline comparison, family F1, whole edit KE/K0
+agreement     theta (adjusted)   A_same
+ 50 %                reference    0.698
+ 75 %                    0.642    0.679
+100 %                    1.006    0.513
+
+55 of 55 recomputed values equal the published values.
+PASS
+
+$ python3 replay/study_b.py
+                correct  valid proof  cited facts exist  cited facts suffice
+Evaluator A     256/256      256/256            256/256              256/256
+Evaluator B     256/256      255/256            255/256              254/256
+    Q153 (valid witness, cited facts sufficient: no)
+    Q256 (all cited facts exist, cited facts sufficient: no)
+PASS
