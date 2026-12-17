@@ -6,7 +6,7 @@
  "status": "Exploratory research, not peer reviewed",
  "note": "Verify with: python3 verify_release.py. Groups refer to docs/RIGHTS.md.",
  "video": {
-  "url": null,
+  "url": "https://youtu.be/SD1DQu4Bn-Y",
   "sha256": "38efe1c7d27fdca6a3b248e43101cb870232762961b3cc0adf8e2c0a79a91fd7"
  },
  "files": [
@@ -61,8 +61,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 8057,
-   "sha256": "a552ad775a18e23b94225fa4a979a57cffe95818e4ae813cd2d1937c2c3b242a",
+   "bytes": 8098,
+   "sha256": "0205928593f94756e2b7a918389c98f3f53a1bee49406fbfd7d0b3846b96f117",
    "group": "Paper and documentation",
    "licence": "MIT"
   },

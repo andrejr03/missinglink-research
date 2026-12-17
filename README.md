@@ -40,9 +40,9 @@ Two results limit what this means:
 
 ## Three-minute video
 
-[![Video thumbnail. Can a probe follow a cue and still track its target? Target discrimination is 0.70, 0.68 and 0.51 at 50, 75 and 100 percent agreement.](docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1-THUMBNAIL.png)](docs/media/MISSINGLINK-VIDEO-SCRIPT-v1.1.md)
+[![Video thumbnail. Can a probe follow a cue and still track its target? Target discrimination is 0.70, 0.68 and 0.51 at 50, 75 and 100 percent agreement.](docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1-THUMBNAIL.png)](https://youtu.be/SD1DQu4Bn-Y)
 
-[Transcript](docs/media/MISSINGLINK-VIDEO-SCRIPT-v1.1.md) · [English captions](docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1.srt)
+**[Watch on YouTube](https://youtu.be/SD1DQu4Bn-Y)** · [Transcript](docs/media/MISSINGLINK-VIDEO-SCRIPT-v1.1.md) · [English captions](docs/media/MISSINGLINK-RESEARCH-VIDEO-v1.1.srt)
 
 The narration is synthetic.
 
